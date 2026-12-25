@@ -17,7 +17,7 @@
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"drei Gäul\"",
+      "prompt": "Translate to English: \"drei Geil\"",
       "answer": "three horses",
       "vocab": ["nt-drei", "fa-gaeul"],
       "needsReview": true
@@ -25,8 +25,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the question: \"What time is it?\"",
-      "answer": ["Wie", "viel", "Uhr", "is", "es"],
-      "bank": ["Wie", "viel", "Uhr", "is", "es", "Zeit"],
+      "answer": ["Wieviel", "Uhr", "is", "es"],
+      "bank": ["Wieviel", "Uhr", "is", "es", "Zeit"],
       "vocab": ["nt-wieviel", "nt-uhr"],
       "needsReview": true
     },
@@ -36,7 +36,7 @@
       "pairs": [
         { "deitsh": "eens", "english": "one" },
         { "deitsh": "fimf", "english": "five" },
-        { "deitsh": "zeh", "english": "ten" },
+        { "deitsh": "zehe", "english": "ten" },
         { "deitsh": "zwansich", "english": "twenty" }
       ],
       "vocab": ["nt-eens", "nt-fimf", "nt-zeh", "nt-zwansich"],
@@ -47,7 +47,7 @@
       "prompt": "True or False?",
       "statement": "A Woch has siwwe Daag.",
       "answer": true,
-      "explanation": "Ya — a week (Woch) is seven (siwwe) days (Daag).",
+      "explanation": "Ya! A week (Woch) is seven (siwwe) days (Daag).",
       "vocab": ["nt-woch", "nt-siwwe", "nt-daag"],
       "needsReview": true
     },
@@ -71,7 +71,7 @@
       "type": "word_bank",
       "prompt": "Build the phrase: \"twenty chickens\"",
       "answer": ["zwansich", "Hinkel"],
-      "bank": ["zwansich", "Hinkel", "dreissich", "Gäul"],
+      "bank": ["zwansich", "Hinkel", "dreissich", "Geil"],
       "vocab": ["nt-zwansich", "fa-hinkel"],
       "needsReview": true
     },
@@ -90,7 +90,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Early on a Sunndaag, you greet a neighbor with:",
-      "options": ["Guder Mariye", "Gut Nacht", "Ade", "Danki"],
+      "options": ["Guder Mariye", "Gut Nacht", "Mach's gut", "Danki"],
       "answer": "Guder Mariye",
       "vocab": ["guder-mariye", "nt-sunndaag"],
       "needsReview": true

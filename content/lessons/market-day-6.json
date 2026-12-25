@@ -6,40 +6,40 @@
   "subtitle": "Quilts, soap, candles, cabbage",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Deppich", "meaning": "quilt", "phonetic": "DEP-pikh", "vocab": ["md-deppich"], "needsReview": true },
+    { "type": "introduce", "word": "Deppich", "meaning": "quilt", "phonetic": "DEP-ikh", "vocab": ["md-deppich"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"quilt\"",
-      "options": ["Deppich", "Sack", "Karreb", "Bett"],
+      "options": ["Deppich", "Sack", "Kareb", "Bett"],
       "answer": "Deppich",
       "vocab": ["md-deppich"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Seef", "meaning": "soap", "phonetic": "zayf", "vocab": ["md-seef"], "needsReview": true },
+    { "type": "introduce", "word": "Seef", "meaning": "soap", "phonetic": "sayf", "vocab": ["md-seef"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"soap\"?",
-      "options": ["Seef", "Deppich", "Wasser", "Kaerz"],
+      "options": ["Seef", "Deppich", "Wasser", "Kerze"],
       "answer": "Seef",
       "vocab": ["md-seef"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Kaerz", "meaning": "candle", "phonetic": "kairts", "vocab": ["md-kaerz"], "needsReview": true },
+    { "type": "introduce", "word": "Kerze", "meaning": "candle", "phonetic": "KAIR-tseh", "vocab": ["md-kaerz"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "What gives light on the table at night?",
-      "options": ["en Kaerz", "en Deppich", "en Sack", "en Seef"],
-      "answer": "en Kaerz",
+      "options": ["en Kerze", "en Deppich", "en Sack", "en Seef"],
+      "answer": "en Kerze",
       "vocab": ["md-kaerz"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Kraut", "meaning": "cabbage", "phonetic": "krowt", "vocab": ["md-kraut"], "needsReview": true },
+    { "type": "introduce", "word": "Graut", "meaning": "cabbage", "phonetic": "growt", "vocab": ["md-kraut"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "Kraut (cabbage) is a kind of Gemies (vegetable).",
+      "statement": "Graut (cabbage) is a kind of Gemies (vegetable).",
       "answer": true,
-      "explanation": "Ya — cabbage (Kraut) is a Gemies, sold fresh or made into sauerkraut.",
+      "explanation": "Ya! Cabbage (Graut) is a Gemies, sold fresh or made into sauerkraut.",
       "vocab": ["md-kraut", "md-gemies"],
       "needsReview": true
     },
@@ -56,8 +56,8 @@
       "pairs": [
         { "deitsh": "Deppich", "english": "quilt" },
         { "deitsh": "Seef", "english": "soap" },
-        { "deitsh": "Kaerz", "english": "candle" },
-        { "deitsh": "Kraut", "english": "cabbage" }
+        { "deitsh": "Kerze", "english": "candle" },
+        { "deitsh": "Graut", "english": "cabbage" }
       ],
       "vocab": ["md-deppich", "md-seef", "md-kaerz", "md-kraut"],
       "needsReview": true

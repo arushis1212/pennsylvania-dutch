@@ -3,14 +3,14 @@
   "lesson_id": "barn-raising-9",
   "title": "Milestone: Der Scheier-Daag (The barn-raising day)",
   "subUnit": "Milestone",
-  "subtitle": "A capstone passage — the whole journey, from morning greeting to the evening blessing",
+  "subtitle": "A capstone passage, the whole journey, from morning greeting to the evening blessing",
   "milestone": true,
   "reviewStatus": "pending",
   "exercises": [
     {
       "type": "multiple_choice",
       "prompt": "It is a sunnich Summer morning. As the Nochbere arrive, they greet one another:",
-      "options": ["Guder Mariye", "Gut Nacht", "Ade", "Wie viel"],
+      "options": ["Guder Mariye", "Gut Nacht", "Mach's gut", "Wieviel"],
       "answer": "Guder Mariye",
       "vocab": ["guder-mariye", "ws-sunnich", "ws-summer"],
       "needsReview": true
@@ -20,7 +20,7 @@
       "prompt": "True or False?",
       "statement": "\"Die Nochbere kumme zamme fer helfe\" means \"The neighbors come together to help.\"",
       "answer": true,
-      "explanation": "Ya — neighbors (Nochbere) come (kumme) together (zamme) to help (helfe): the heart of a barn raising.",
+      "explanation": "Ya! Neighbors (Nochbere) come (kumme) together (zamme) to help (helfe): the heart of a barn raising.",
       "vocab": ["fc-nochber", "fc-kumme", "md-zamme", "fh-helfe"],
       "needsReview": true
     },
@@ -35,7 +35,7 @@
     {
       "type": "multiple_choice",
       "prompt": "To drive a Naggel into a Bord, you reach for the:",
-      "options": ["Hammer", "Saag", "Ledder", "Kaffi"],
+      "options": ["Hammer", "Saeg", "Leeder", "Kaffi"],
       "answer": "Hammer",
       "vocab": ["br-hammer", "br-naggel", "br-bord"],
       "needsReview": true
@@ -59,8 +59,8 @@
     {
       "type": "word_bank",
       "prompt": "At the midday break: \"I would like coffee and cake.\"",
-      "answer": ["Ich", "hätt", "gern", "Kaffi", "un", "Kuche"],
-      "bank": ["Ich", "hätt", "gern", "Kaffi", "un", "Kuche", "Boi"],
+      "answer": ["Ich", "hett", "gaern", "Kaffi", "un", "Kuche"],
+      "bank": ["Ich", "hett", "gaern", "Kaffi", "un", "Kuche", "Boi"],
       "vocab": ["fd-haett-gern", "fd-kaffi", "br-un", "fd-kuche"],
       "needsReview": true
     },
@@ -69,7 +69,7 @@
       "prompt": "True or False?",
       "statement": "After a big Middaagesse, everyone is satt, not hungrich.",
       "answer": true,
-      "explanation": "Ya — the shared lunch (Middaagesse) leaves the workers full (satt), not hungry (hungrich).",
+      "explanation": "Ya! The shared lunch (Middaagesse) leaves the workers full (satt), not hungry (hungrich).",
       "vocab": ["fd-middaagesse", "br-satt", "fd-hungrich"],
       "needsReview": true
     },
@@ -84,7 +84,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Am Owed (in the evening), the Scheier is ___.",
-      "options": ["faddich", "meed", "billich", "nass"],
+      "options": ["faddich", "mied", "billich", "nass"],
       "answer": "faddich",
       "vocab": ["br-faddich", "fa-scheier"],
       "needsReview": true
@@ -92,7 +92,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Tired but glad, the Familye gives thanks and a Sege. To part warmly, they say:",
-      "options": ["Sei gsund", "Wie viel", "Loss uns", "Guder Mariye"],
+      "options": ["Sei gsund", "Wieviel", "Loss uns", "Guder Mariye"],
       "answer": "Sei gsund",
       "vocab": ["fc-sei-gsund", "fc-sege", "fh-familye"],
       "needsReview": true

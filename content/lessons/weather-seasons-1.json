@@ -6,7 +6,7 @@
   "subtitle": "Weather, sun, rain, snow",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Wedder", "meaning": "weather", "phonetic": "VED-der", "vocab": ["ws-wedder"], "needsReview": true },
+    { "type": "introduce", "word": "Wedder", "meaning": "weather", "phonetic": "VED-er", "vocab": ["ws-wedder"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"weather\"",
@@ -15,7 +15,7 @@
       "vocab": ["ws-wedder"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Sunn", "meaning": "sun", "phonetic": "zoon", "vocab": ["ws-sunn"], "needsReview": true },
+    { "type": "introduce", "word": "Sunn", "meaning": "sun", "phonetic": "suun", "vocab": ["ws-sunn"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"sun\"",
@@ -24,21 +24,21 @@
       "vocab": ["ws-sunn"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Rege", "meaning": "rain", "phonetic": "RAY-geh", "vocab": ["ws-rege"], "needsReview": true },
+    { "type": "introduce", "word": "Regge", "meaning": "rain", "phonetic": "REGH-eh", "vocab": ["ws-rege"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"rain\"?",
-      "options": ["Rege", "Sunn", "Wedder", "Wasser"],
-      "answer": "Rege",
+      "options": ["Regge", "Sunn", "Wedder", "Wasser"],
+      "answer": "Regge",
       "vocab": ["ws-rege"],
       "needsReview": true
     },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Es regert\" means \"it is raining.\"",
-      "answer": true,
-      "explanation": "Ya — from Rege (rain) comes \"Es regert\" (it rains / it's raining).",
+      "statement": "\"Es reggert\" means \"it is snowing.\"",
+      "answer": false,
+      "explanation": "Nee! From Regge (rain) comes \"Es reggert\" (it's raining).",
       "vocab": ["ws-rege"],
       "needsReview": true
     },
@@ -46,7 +46,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"snow\"",
-      "options": ["Schnee", "Rege", "Sunn", "Millich"],
+      "options": ["Schnee", "Regge", "Sunn", "Millich"],
       "answer": "Schnee",
       "vocab": ["ws-schnee"],
       "needsReview": true
@@ -56,7 +56,7 @@
       "prompt": "True or False?",
       "statement": "When \"es schneet,\" cold white Schnee falls from the sky.",
       "answer": true,
-      "explanation": "Ya — \"Es schneet\" means \"it is snowing.\" Schnee is cold (kalt) and white.",
+      "explanation": "Ya! \"Es schneet\" means \"it is snowing.\" Schnee is cold (kalt) and white.",
       "vocab": ["ws-schnee"],
       "needsReview": true
     },
@@ -73,7 +73,7 @@
       "pairs": [
         { "deitsh": "Wedder", "english": "weather" },
         { "deitsh": "Sunn", "english": "sun" },
-        { "deitsh": "Rege", "english": "rain" },
+        { "deitsh": "Regge", "english": "rain" },
         { "deitsh": "Schnee", "english": "snow" }
       ],
       "vocab": ["ws-wedder", "ws-sunn", "ws-rege", "ws-schnee"],

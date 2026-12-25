@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Dobbin } from "@/components/Dobbin";
 import { HexSign } from "@/components/Motifs";
 import { Horseshoe } from "@/components/Horseshoe";
+import { button } from "@/components/ui";
 
 /**
  * First-run onboarding: a short 3-screen intro shown once to brand-new learners
@@ -14,10 +15,19 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
   const [step, setStep] = useState(0);
   const last = 2;
 
+  // Native <dialog> gives us focus trapping, Escape and background inertness.
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    dialog.current?.showModal();
+  }, []);
+
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-wood-800/50 backdrop-blur-sm">
-      <div className="flex min-h-full items-center justify-center p-4">
-        <div className="w-full min-w-0 max-w-md rounded-chunky border-4 border-wood-300 bg-cream p-6 shadow-card">
+    <dialog
+      ref={dialog}
+      aria-label="Welcome to DeitschLingo"
+      onCancel={onDone}
+      className="m-auto w-[calc(100%-2rem)] max-w-md rounded-chunky border-4 border-wood-300 bg-cream p-6 shadow-card backdrop:bg-wood-900/60"
+    >
         {step === 0 && (
           <div className="flex flex-col items-center gap-4 text-center">
             <Dobbin mood="wave" size={128} />
@@ -46,8 +56,8 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
               </div>
               <p className="font-body text-sm text-wood-600">
                 <span className="font-display text-wood-800">Hooves</span> are your energy. A wrong
-                answer costs one, and they refill slowly over a few hours, so you can&apos;t binge the
-                whole barn in one sitting.
+                answer costs one, and they refill over a few hours. Studying seriously? Switch them off
+                any time under Progress &amp; settings.
               </p>
             </div>
           </div>
@@ -80,7 +90,7 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
             <button
               type="button"
               onClick={onDone}
-              className="font-body text-sm text-wood-400 underline-offset-2 hover:underline"
+              className="font-body text-sm text-wood-600 underline-offset-2 hover:underline"
             >
               Skip
             </button>
@@ -88,7 +98,7 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
             <button
               type="button"
               onClick={() => setStep((s) => s - 1)}
-              className="font-body text-sm font-semibold text-wood-500 hover:text-wood-700"
+              className="font-body text-sm font-semibold text-wood-600 hover:text-wood-700"
             >
               Back
             </button>
@@ -97,14 +107,12 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
           <button
             type="button"
             onClick={() => (step === last ? onDone() : setStep((s) => s + 1))}
-            className="rounded-chunky border-4 border-barn-700 bg-barn-500 px-7 py-3 font-display text-lg text-white shadow-pop transition active:translate-y-1 active:shadow-none"
+            className={button("barn")}
           >
-            {step === last ? "Los geht's!" : "Next"}
+            {step === last ? "Giddy-up!" : "Next"}
           </button>
         </div>
-        </div>
-      </div>
-    </div>
+    </dialog>
   );
 }
 

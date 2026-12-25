@@ -6,7 +6,7 @@
   "subtitle": "Eating, breakfast, lunch, supper",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "esse", "meaning": "to eat", "phonetic": "ES-seh", "vocab": ["fd-esse"], "needsReview": true },
+    { "type": "introduce", "word": "esse", "meaning": "to eat", "phonetic": "ESS-eh", "vocab": ["fd-esse"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to eat\"",
@@ -15,20 +15,20 @@
       "vocab": ["fd-esse"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Frühschtick", "meaning": "breakfast", "phonetic": "FREE-shtick", "vocab": ["fd-fruehschtick"], "needsReview": true },
+    { "type": "introduce", "word": "Mariye-esse", "meaning": "breakfast", "phonetic": "MAH-ree-yeh-ess-eh", "vocab": ["fd-fruehschtick"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"breakfast\"",
-      "options": ["Frühschtick", "Mudder", "Uhr", "Gaul"],
-      "answer": "Frühschtick",
+      "options": ["Mariye-esse", "Mudder", "Uhr", "Gaul"],
+      "answer": "Mariye-esse",
       "vocab": ["fd-fruehschtick"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Middaagesse", "meaning": "lunch", "phonetic": "MID-dahg-es-seh", "vocab": ["fd-middaagesse"], "needsReview": true },
+    { "type": "introduce", "word": "Middaagesse", "meaning": "lunch", "phonetic": "MID-dawk-ess-eh", "vocab": ["fd-middaagesse"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word is the midday meal?",
-      "options": ["Middaagesse", "Frühschtick", "esse", "Daag"],
+      "options": ["Middaagesse", "Mariye-esse", "esse", "Daag"],
       "answer": "Middaagesse",
       "vocab": ["fd-middaagesse"],
       "needsReview": true
@@ -36,24 +36,24 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"esse\" means \"to eat.\"",
-      "answer": true,
-      "explanation": "Ya! esse is \"to eat\": Ich ess (I eat).",
+      "statement": "\"esse\" means \"to cook.\"",
+      "answer": false,
+      "explanation": "Nee! esse is \"to eat\": Ich ess (I eat).",
       "vocab": ["fd-esse"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Nachtesse", "meaning": "supper", "phonetic": "NAHKT-es-seh", "vocab": ["fd-nachtesse"], "needsReview": true },
+    { "type": "introduce", "word": "Nachtesse", "meaning": "supper", "phonetic": "NAHKHT-ess-eh", "vocab": ["fd-nachtesse"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word is the evening meal?",
-      "options": ["Nachtesse", "Middaagesse", "Frühschtick", "Uhr"],
+      "options": ["Nachtesse", "Middaagesse", "Mariye-esse", "Uhr"],
       "answer": "Nachtesse",
       "vocab": ["fd-nachtesse"],
       "needsReview": true
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Frühschtick\"",
+      "prompt": "Translate to English: \"Mariye-esse\"",
       "answer": "breakfast",
       "vocab": ["fd-fruehschtick"],
       "needsReview": true
@@ -61,9 +61,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "Frühschtick comes earlier in the day than Nachtesse.",
+      "statement": "Mariye-esse comes earlier in the day than Nachtesse.",
       "answer": true,
-      "explanation": "Ya — breakfast (Frühschtick) is the morning meal; supper (Nachtesse) is at night.",
+      "explanation": "Ya! Breakfast (Mariye-esse) is the morning meal; supper (Nachtesse) is at night.",
       "vocab": ["fd-fruehschtick", "fd-nachtesse"],
       "needsReview": true
     },
@@ -72,7 +72,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "esse", "english": "to eat" },
-        { "deitsh": "Frühschtick", "english": "breakfast" },
+        { "deitsh": "Mariye-esse", "english": "breakfast" },
         { "deitsh": "Middaagesse", "english": "lunch" },
         { "deitsh": "Nachtesse", "english": "supper" }
       ],

@@ -15,7 +15,7 @@
       "vocab": ["nt-sex"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "siwwe", "meaning": "seven", "phonetic": "SIV-veh", "vocab": ["nt-siwwe"], "needsReview": true },
+    { "type": "introduce", "word": "siwwe", "meaning": "seven", "phonetic": "SIV-eh", "vocab": ["nt-siwwe"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"seven\"",
@@ -50,12 +50,12 @@
       "vocab": ["nt-nein"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "zeh", "meaning": "ten", "phonetic": "tsay", "vocab": ["nt-zeh"], "needsReview": true },
+    { "type": "introduce", "word": "zehe", "meaning": "ten", "phonetic": "TSAY-eh", "vocab": ["nt-zeh"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"ten\"?",
-      "options": ["zeh", "nein", "acht", "vier"],
-      "answer": "zeh",
+      "options": ["zehe", "nein", "acht", "vier"],
+      "answer": "zehe",
       "vocab": ["nt-zeh"],
       "needsReview": true
     },
@@ -71,8 +71,8 @@
     {
       "type": "word_bank",
       "prompt": "Put these in counting order: eight, nine, ten",
-      "answer": ["acht", "nein", "zeh"],
-      "bank": ["acht", "nein", "zeh", "siwwe"],
+      "answer": ["acht", "nein", "zehe"],
+      "bank": ["acht", "nein", "zehe", "siwwe"],
       "vocab": ["nt-acht", "nt-nein", "nt-zeh"],
       "needsReview": true
     },
@@ -83,7 +83,7 @@
         { "deitsh": "sex", "english": "six" },
         { "deitsh": "siwwe", "english": "seven" },
         { "deitsh": "acht", "english": "eight" },
-        { "deitsh": "zeh", "english": "ten" }
+        { "deitsh": "zehe", "english": "ten" }
       ],
       "vocab": ["nt-sex", "nt-siwwe", "nt-acht", "nt-zeh"],
       "needsReview": true

@@ -1,7 +1,7 @@
 {
   "unit": "greetings",
   "lesson_id": "greetings-1",
-  "title": "Hallo & Ade",
+  "title": "Hallo & Mach's gut",
   "subtitle": "Hello and goodbye",
   "reviewStatus": "pending",
   "exercises": [
@@ -32,7 +32,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"Yes\"?",
-      "options": ["Nee", "Ya", "Ade", "Hallo"],
+      "options": ["Nee", "Ya", "Mach's gut", "Hallo"],
       "answer": "Ya",
       "vocab": ["ya"],
       "needsReview": true
@@ -63,17 +63,17 @@
     },
     {
       "type": "introduce",
-      "word": "Ade",
+      "word": "Mach's gut",
       "meaning": "Goodbye",
-      "phonetic": "ah-DAY",
+      "phonetic": "mahkhs GOOT",
       "vocab": ["ade"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"Goodbye\"",
-      "options": ["Ade", "Hallo", "Ya", "is"],
-      "answer": "Ade",
+      "options": ["Mach's gut", "Hallo", "Ya", "is"],
+      "answer": "Mach's gut",
       "vocab": ["ade"],
       "needsReview": true
     },
@@ -88,8 +88,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the phrase: \"Hello, goodbye\"",
-      "answer": ["Hallo", "ade"],
-      "bank": ["Hallo", "ade", "Ya", "Nee"],
+      "answer": ["Hallo", "mach's gut"],
+      "bank": ["Hallo", "mach's gut", "Ya", "Nee"],
       "vocab": ["hallo", "ade"],
       "needsReview": true
     },

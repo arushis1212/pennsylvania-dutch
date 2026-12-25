@@ -140,6 +140,12 @@ export interface VocabEntry {
    * See PRD.md Section 6.2 / vocab schema in CLAUDE.md.
    */
   phonetic: string;
+  /** Grammatical gender of a noun, where a cited source gives one. */
+  gender?: "m" | "f" | "n" | "m/f";
+  /** Plural form, where a cited source gives one. */
+  plural?: string;
+  /** Reference works this spelling was checked against - see lib/sources.ts. */
+  sources?: string[];
   needsReview?: boolean;
 }
 

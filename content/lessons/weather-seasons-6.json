@@ -6,21 +6,21 @@
   "subtitle": "Spring, autumn, and falling leaves",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Frühyaahr", "meaning": "spring", "phonetic": "FREE-yaar", "vocab": ["ws-fruehyaahr"], "needsReview": true },
+    { "type": "introduce", "word": "Friehyaahr", "meaning": "spring", "phonetic": "FREE-yawr", "vocab": ["ws-fruehyaahr"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which season comes after Winder, when it turns warm again?",
-      "options": ["Frühyaahr", "Summer", "Harebscht", "Yaahr"],
-      "answer": "Frühyaahr",
+      "options": ["Friehyaahr", "Summer", "Haerbscht", "Yaahr"],
+      "answer": "Friehyaahr",
       "vocab": ["ws-fruehyaahr", "ws-winder"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Harebscht", "meaning": "autumn", "phonetic": "HAH-rebsht", "vocab": ["ws-harebscht"], "needsReview": true },
+    { "type": "introduce", "word": "Haerbscht", "meaning": "autumn", "phonetic": "HAIRPSHT", "vocab": ["ws-harebscht"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"autumn\" (fall)?",
-      "options": ["Harebscht", "Frühyaahr", "Summer", "Winder"],
-      "answer": "Harebscht",
+      "options": ["Haerbscht", "Friehyaahr", "Summer", "Winder"],
+      "answer": "Haerbscht",
       "vocab": ["ws-harebscht"],
       "needsReview": true
     },
@@ -36,24 +36,24 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "Im Harebscht falls the Blatt from the tree.",
+      "statement": "Im Haerbscht (in autumn), the leaves fall from the trees.",
       "answer": true,
-      "explanation": "Ya — in autumn (Harebscht), the leaves (Blatt) turn color and fall.",
+      "explanation": "Ya! One leaf is a Blatt. Several are Bledder.",
       "vocab": ["ws-harebscht", "ws-blatt"],
       "needsReview": true
     },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "There are four seasons: Frühyaahr, Summer, Harebscht, and Winder.",
+      "statement": "There are four seasons: Friehyaahr, Summer, Haerbscht, and Winder.",
       "answer": true,
-      "explanation": "Ya — spring, summer, autumn, winter make the turning Yaahr (year).",
+      "explanation": "Ya! Spring, summer, autumn, winter make the turning Yaahr (year).",
       "vocab": ["ws-fruehyaahr", "ws-summer", "ws-harebscht", "ws-winder"],
       "needsReview": true
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Frühyaahr\"",
+      "prompt": "Translate to English: \"Friehyaahr\"",
       "answer": "spring",
       "vocab": ["ws-fruehyaahr"],
       "needsReview": true
@@ -62,8 +62,8 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "Frühyaahr", "english": "spring" },
-        { "deitsh": "Harebscht", "english": "autumn" },
+        { "deitsh": "Friehyaahr", "english": "spring" },
+        { "deitsh": "Haerbscht", "english": "autumn" },
         { "deitsh": "Blatt", "english": "leaf" },
         { "deitsh": "Summer", "english": "summer" }
       ],

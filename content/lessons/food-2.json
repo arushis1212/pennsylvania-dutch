@@ -6,16 +6,16 @@
   "subtitle": "Drinking, water, milk, coffee",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "trinke", "meaning": "to drink", "phonetic": "TRINK-eh", "vocab": ["fd-trinke"], "needsReview": true },
+    { "type": "introduce", "word": "drinke", "meaning": "to drink", "phonetic": "DRING-keh", "vocab": ["fd-trinke"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to drink\"",
-      "options": ["trinke", "esse", "koche", "hawwe"],
-      "answer": "trinke",
+      "options": ["drinke", "esse", "koche", "hawwe"],
+      "answer": "drinke",
       "vocab": ["fd-trinke"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Wasser", "meaning": "water", "phonetic": "VAH-ser", "vocab": ["fd-wasser"], "needsReview": true },
+    { "type": "introduce", "word": "Wasser", "meaning": "water", "phonetic": "VAHSS-er", "vocab": ["fd-wasser"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"water\"",
@@ -24,11 +24,11 @@
       "vocab": ["fd-wasser"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Millich", "meaning": "milk", "phonetic": "MIL-likh", "vocab": ["fd-millich"], "needsReview": true },
+    { "type": "introduce", "word": "Millich", "meaning": "milk", "phonetic": "MIL-ikh", "vocab": ["fd-millich"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"milk\"?",
-      "options": ["Millich", "Wasser", "trinke", "Frühschtick"],
+      "options": ["Millich", "Wasser", "drinke", "Mariye-esse"],
       "answer": "Millich",
       "vocab": ["fd-millich"],
       "needsReview": true
@@ -36,13 +36,13 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"trinke\" means \"to drink.\"",
+      "statement": "\"drinke\" means \"to drink.\"",
       "answer": true,
-      "explanation": "Ya! trinke is \"to drink\": Ich drink Wasser (I drink water).",
+      "explanation": "Ya! drinke is \"to drink\": Ich drink Wasser (I drink water).",
       "vocab": ["fd-trinke", "fd-wasser"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Kaffi", "meaning": "coffee", "phonetic": "KAH-fee", "vocab": ["fd-kaffi"], "needsReview": true },
+    { "type": "introduce", "word": "Kaffi", "meaning": "coffee", "phonetic": "KAHF-ee", "vocab": ["fd-kaffi"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"coffee\"",
@@ -64,7 +64,7 @@
       "prompt": "True or False?",
       "statement": "Millich (milk) comes from a Kuh.",
       "answer": true,
-      "explanation": "Ya — milk (Millich) comes from a cow (Kuh), which you milk (melke).",
+      "explanation": "Ya! Milk (Millich) comes from a cow (Kuh), which you milk (melke).",
       "vocab": ["fd-millich", "fa-kuh"],
       "needsReview": true
     },
@@ -72,7 +72,7 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "trinke", "english": "to drink" },
+        { "deitsh": "drinke", "english": "to drink" },
         { "deitsh": "Wasser", "english": "water" },
         { "deitsh": "Millich", "english": "milk" },
         { "deitsh": "Kaffi", "english": "coffee" }

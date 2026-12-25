@@ -3,10 +3,10 @@
   "lesson_id": "family-home-5",
   "title": "Around the House",
   "subUnit": "Around the House",
-  "subtitle": "House, kitchen, living room, bedroom, door",
+  "subtitle": "House, kitchen, room, bedroom, door",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Haus", "meaning": "house", "phonetic": "hows", "vocab": ["fh-haus"], "needsReview": true },
+    { "type": "introduce", "word": "Haus", "meaning": "house", "phonetic": "howss", "vocab": ["fh-haus"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"house\"",
@@ -24,12 +24,12 @@
       "vocab": ["fh-kich"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Schtupp", "meaning": "living room", "phonetic": "shtoop", "vocab": ["fh-schtupp"], "needsReview": true },
+    { "type": "introduce", "word": "Schtubb", "meaning": "room", "phonetic": "shtuup", "vocab": ["fh-schtupp"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "Which word means \"living room\"?",
-      "options": ["Schtupp", "Kich", "Haus", "Ya"],
-      "answer": "Schtupp",
+      "prompt": "Which word means \"room\"?",
+      "options": ["Schtubb", "Kich", "Haus", "Ya"],
+      "answer": "Schtubb",
       "vocab": ["fh-schtupp"],
       "needsReview": true
     },
@@ -44,7 +44,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"bedroom\"",
-      "options": ["Kammer", "Schtupp", "Kich", "Haus"],
+      "options": ["Kammer", "Schtubb", "Kich", "Haus"],
       "answer": "Kammer",
       "vocab": ["fh-kammer"],
       "needsReview": true

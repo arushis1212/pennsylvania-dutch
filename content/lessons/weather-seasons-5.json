@@ -6,7 +6,7 @@
   "subtitle": "Year, summer, winter",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Yaahr", "meaning": "year", "phonetic": "yaar", "vocab": ["ws-yaahr"], "needsReview": true },
+    { "type": "introduce", "word": "Yaahr", "meaning": "year", "phonetic": "yawr", "vocab": ["ws-yaahr"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"year\"",
@@ -15,7 +15,7 @@
       "vocab": ["ws-yaahr"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Summer", "meaning": "summer", "phonetic": "ZOOM-mer", "vocab": ["ws-summer"], "needsReview": true },
+    { "type": "introduce", "word": "Summer", "meaning": "summer", "phonetic": "SUUM-er", "vocab": ["ws-summer"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which season is warm and sunnich?",
@@ -27,7 +27,7 @@
     { "type": "introduce", "word": "Winder", "meaning": "winter", "phonetic": "VIN-der", "vocab": ["ws-winder"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "In which season does es schnee (it snow) and turn kalt?",
+      "prompt": "In which season does it snow (es schneet) and turn kalt?",
       "options": ["Winder", "Summer", "Yaahr", "Sunn"],
       "answer": "Winder",
       "vocab": ["ws-winder", "ws-schnee"],
@@ -36,17 +36,17 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "Der Summer is wermer as der Winder.",
-      "answer": true,
-      "explanation": "Ya — summer is warmer than winter (wermer as = warmer than); winter is kelter as summer.",
+      "statement": "Der Winder is waermer as der Summer.",
+      "answer": false,
+      "explanation": "Nee! Der Summer is waermer (warmer). Der Winder is kelder (colder).",
       "vocab": ["ws-summer", "ws-winder"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the sentence: \"Winter is colder than summer.\"",
-      "answer": ["Der", "Winder", "is", "kelter", "as", "der", "Summer"],
-      "bank": ["Der", "Winder", "is", "kelter", "as", "der", "Summer", "wermer"],
+      "answer": ["Der", "Winder", "is", "kelder", "as", "der", "Summer"],
+      "bank": ["Der", "Winder", "is", "kelder", "as", "der", "Summer", "waermer"],
       "vocab": ["ws-winder", "ws-summer"],
       "needsReview": true
     },

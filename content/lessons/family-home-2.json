@@ -33,13 +33,13 @@
       "vocab": ["fh-kind"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "mei", "meaning": "my", "phonetic": "migh", "vocab": ["fh-mei"], "needsReview": true },
+    { "type": "introduce", "word": "mei", "meaning": "my", "phonetic": "my", "vocab": ["fh-mei"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Mei\" means \"my.\"",
-      "answer": true,
-      "explanation": "Ya! \"Mei Mudder\" means \"my mother.\"",
+      "statement": "\"Mei\" means \"your.\"",
+      "answer": false,
+      "explanation": "Nee! \"Mei\" is \"my\": \"Mei Mudder\" means \"my mother.\"",
       "vocab": ["fh-mei"],
       "needsReview": true
     },

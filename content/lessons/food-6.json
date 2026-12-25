@@ -3,7 +3,7 @@
   "lesson_id": "food-6",
   "title": "How Does It Taste?",
   "subUnit": "Sweets & Baking",
-  "subtitle": "Good, sweet, warm, cold — describing food",
+  "subtitle": "Good, sweet, warm, cold, describing food",
   "reviewStatus": "pending",
   "exercises": [
     { "type": "introduce", "word": "gut", "meaning": "good", "phonetic": "goot", "vocab": ["fd-gut"], "needsReview": true },
@@ -15,7 +15,7 @@
       "vocab": ["fd-gut"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "siess", "meaning": "sweet", "phonetic": "zeess", "vocab": ["fd-siess"], "needsReview": true },
+    { "type": "introduce", "word": "siess", "meaning": "sweet", "phonetic": "seess", "vocab": ["fd-siess"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"sweet\"?",
@@ -29,7 +29,7 @@
       "prompt": "True or False?",
       "statement": "Zucker (sugar) is siess (sweet).",
       "answer": true,
-      "explanation": "Ya — sugar and honey are both siess (sweet).",
+      "explanation": "Ya! Sugar and honey are both siess (sweet).",
       "vocab": ["fd-zucker", "fd-siess"],
       "needsReview": true
     },
@@ -56,7 +56,7 @@
       "prompt": "True or False?",
       "statement": "Kaffi is often warm, and Wasser can be kalt.",
       "answer": true,
-      "explanation": "Ya — coffee (Kaffi) is usually warm; water (Wasser) can be cold (kalt).",
+      "explanation": "Ya! Coffee (Kaffi) is usually warm; water (Wasser) can be cold (kalt).",
       "vocab": ["fd-kaffi", "fd-warm", "fd-wasser", "fd-kalt"],
       "needsReview": true
     },

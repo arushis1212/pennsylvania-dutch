@@ -10,7 +10,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"eleven\"",
-      "options": ["elf", "zeh", "nein", "fimf"],
+      "options": ["elf", "zehe", "nein", "fimf"],
       "answer": "elf",
       "vocab": ["nt-elf"],
       "needsReview": true
@@ -19,7 +19,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"twelve\"?",
-      "options": ["zwelf", "elf", "zeh", "zwee"],
+      "options": ["zwelf", "elf", "zehe", "zwee"],
       "answer": "zwelf",
       "vocab": ["nt-zwelf"],
       "needsReview": true
@@ -28,26 +28,26 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"dreizeh\" (13) is built from \"drei\" (3) plus \"zeh\" (10).",
+      "statement": "\"dreizeh\" (13) is built from \"drei\" (3) plus \"zehe\" (10).",
       "answer": true,
-      "explanation": "Ya! From 13 up, many numbers end in -zeh (ten): drei + zeh = dreizeh, just like English thir-teen.",
+      "explanation": "Ya! From 13 up, many numbers end in -zeh (ten): drei + zehe = dreizeh, just like English thir-teen.",
       "vocab": ["nt-dreizeh", "nt-drei", "nt-zeh"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "wie viel", "meaning": "how many", "phonetic": "vee FEEL", "vocab": ["nt-wieviel"], "needsReview": true },
+    { "type": "introduce", "word": "wieviel", "meaning": "how many", "phonetic": "vee-FEEL", "vocab": ["nt-wieviel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "You want to ask \"how many?\" You say:",
-      "options": ["wie viel", "wie bischt", "was is sell", "guder Daag"],
-      "answer": "wie viel",
+      "options": ["wieviel", "wie bischt", "was is sell", "guder Daag"],
+      "answer": "wieviel",
       "vocab": ["nt-wieviel"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the phrase: \"two horses\" (number + plural noun)",
-      "answer": ["zwee", "Gäul"],
-      "bank": ["zwee", "Gäul", "Gaul", "drei"],
+      "answer": ["zwee", "Geil"],
+      "bank": ["zwee", "Geil", "Gaul", "drei"],
       "vocab": ["nt-zwee", "fa-gaeul"],
       "needsReview": true
     },
@@ -61,8 +61,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the question: \"How many chickens?\"",
-      "answer": ["wie", "viel", "Hinkel"],
-      "bank": ["wie", "viel", "Hinkel", "Gaul"],
+      "answer": ["wieviel", "Hinkel"],
+      "bank": ["wieviel", "Hinkel", "Gaul"],
       "vocab": ["nt-wieviel", "fa-hinkel"],
       "needsReview": true
     },
@@ -73,7 +73,7 @@
         { "deitsh": "elf", "english": "eleven" },
         { "deitsh": "zwelf", "english": "twelve" },
         { "deitsh": "dreizeh", "english": "thirteen" },
-        { "deitsh": "wie viel", "english": "how many" }
+        { "deitsh": "wieviel", "english": "how many" }
       ],
       "vocab": ["nt-elf", "nt-zwelf", "nt-dreizeh", "nt-wieviel"],
       "needsReview": true

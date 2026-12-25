@@ -1,14 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import type { Exercise, Lesson } from "@/lib/types";
 import { isGradable } from "@/lib/types";
-import { AnswerValue, gradeExercise, isAnswerReady, correctAnswerText } from "@/lib/grade";
+import { AnswerValue, gradeExercise, isAnswerReady, correctAnswerText, judgeTyped } from "@/lib/grade";
 import { ProgressState } from "@/lib/progress";
 import { displayStreak } from "@/lib/streak";
 import { lessonXp, isLessonPassed } from "@/lib/xp";
-import { msUntilNextHoof, formatCountdown } from "@/lib/energy";
+import { MAX_HOOVES, msUntilNextHoof, formatCountdown } from "@/lib/energy";
+import { nextLesson } from "@/lib/unitGate";
+import { useFocusFallback } from "@/lib/useFocusFallback";
+import { button } from "@/components/ui";
 import { Dobbin, DOBBIN_BARKS, DobbinMood } from "@/components/Dobbin";
 import { QuiltBand } from "@/components/Motifs";
 import { Horseshoe } from "@/components/Horseshoe";
@@ -31,10 +34,12 @@ export function LessonPlayer({
   lesson,
   progress,
   actions,
+  onRestart,
 }: {
   lesson: Lesson;
   progress: ProgressState;
   actions: ProgressActions;
+  onRestart: () => void;
 }) {
   const [index, setIndex] = useState(0);
   const [phase, setPhase] = useState<Phase>("answering");
@@ -52,9 +57,28 @@ export function LessonPlayer({
   const exercise = lesson.exercises[index];
   const isIntro = exercise.type === "introduce";
   const hooves = progress.energy.hooves;
+  const usesHooves = progress.pace === "steady";
+  const ready = isAnswerReady(exercise, value);
+
+  const stage = useRef<HTMLElement>(null);
+  useFocusFallback(stage, index);
+
+  // Enter checks the answer; Continue then takes focus itself. Other focused
+  // controls keep their own Enter, except the choice that is already picked.
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const control = e.target instanceof Element ? e.target.closest("a, button, input") : null;
+      const ownsEnter = control !== null && control.getAttribute("aria-pressed") !== "true";
+      if (e.key !== "Enter" || e.repeat || ownsEnter || isIntro || phase !== "answering" || !ready) return;
+      e.preventDefault();
+      check();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  });
 
   // Guard: no Hooves to even start.
-  if (hooves <= 0 && !done && !lockedOut && phase === "answering" && index === 0 && correctCount === 0 && mistakes === 0) {
+  if (usesHooves && hooves <= 0 && !done && !lockedOut && phase === "answering" && index === 0 && correctCount === 0 && mistakes === 0) {
     return <OutOfHooves progress={progress} />;
   }
   if (lockedOut) return <OutOfHooves progress={progress} />;
@@ -67,11 +91,10 @@ export function LessonPlayer({
         total={gradableTotal}
         progress={progress}
         streakBefore={streakBefore}
+        onRestart={onRestart}
       />
     );
   }
-
-  const ready = isAnswerReady(exercise, value);
 
   // Advance to the next step, or finish the lesson. Shared by quiz "Continue"
   // and introduce "Got it!".
@@ -112,13 +135,22 @@ export function LessonPlayer({
 
   // Quiz "Continue" after checking an answer.
   function quizContinue() {
-    // If that mistake emptied the stable, force a break.
-    if (!lastCorrect && progress.energy.hooves <= 0) {
+    // If that mistake emptied the stable, force a break - unless the lesson is over anyway.
+    if (usesHooves && !lastCorrect && hooves <= 0 && index + 1 < stepCount) {
       setLockedOut(true);
       return;
     }
     advance();
   }
+
+  // Accepted despite a small slip: show the usual spelling.
+  const spellingTip =
+    phase === "checked" &&
+    lastCorrect &&
+    exercise.type === "translate" &&
+    judgeTyped(String(value), exercise.answer, exercise.acceptedAnswers) === "close"
+      ? exercise.answer
+      : null;
 
   const mood: DobbinMood = phase === "checked" ? (lastCorrect ? "correct" : "incorrect") : "idle";
 
@@ -130,21 +162,28 @@ export function LessonPlayer({
           <Link
             href="/"
             aria-label="Leave lesson"
-            className="text-2xl text-wood-500 transition hover:text-barn-500"
+            className="text-2xl text-wood-600 transition hover:text-barn-700"
           >
             ✕
           </Link>
-          <div className="h-4 flex-1 overflow-hidden rounded-full border-2 border-wood-300 bg-white">
+          <div role="progressbar"
+            aria-label="Lesson progress"
+            aria-valuemin={0}
+            aria-valuemax={stepCount}
+            aria-valuenow={index}
+            className="h-4 flex-1 overflow-hidden rounded-full border-2 border-wood-300 bg-white">
             <div
               className="h-full rounded-full bg-wheat-400 transition-all"
               style={{ width: `${(index / stepCount) * 100}%` }}
             />
           </div>
-          <div className="flex items-center" title="Hooves (energy)">
-            {Array.from({ length: 5 }).map((_, i) => (
-              <Horseshoe key={i} filled={i < hooves} size={24} />
-            ))}
-          </div>
+          {usesHooves && (
+            <div className="flex items-center" title="Hooves (energy)" role="img" aria-label={`${hooves} of ${MAX_HOOVES} Hooves left`}>
+              {Array.from({ length: MAX_HOOVES }).map((_, i) => (
+                <Horseshoe key={i} filled={i < hooves} size={24} />
+              ))}
+            </div>
+          )}
         </div>
         <div className="mx-auto mt-3 max-w-2xl">
           <QuiltBand />
@@ -152,8 +191,8 @@ export function LessonPlayer({
       </header>
 
       {/* Exercise body */}
-      <main className="mx-auto w-full max-w-2xl flex-1 px-4 py-8">
-        <p className="mb-2 font-body text-sm font-semibold uppercase tracking-wide text-wood-400">
+      <main ref={stage} tabIndex={-1} className="mx-auto w-full max-w-2xl flex-1 px-4 py-8">
+        <p className="mb-2 font-body text-sm font-semibold uppercase tracking-wide text-wood-600">
           {lesson.title} · {index + 1} / {stepCount}
         </p>
         <div key={index}>
@@ -180,11 +219,13 @@ export function LessonPlayer({
         <div className="mx-auto flex max-w-2xl items-center gap-4">
           {isIntro ? (
             <>
-              <p className="font-body text-sm text-wood-400">No quiz here, just meet the word. 👋</p>
+              <p className="font-body text-sm text-wood-600">No quiz here, just meet the word. 👋</p>
               <button
                 type="button"
+                key={index}
+                autoFocus
                 onClick={advance}
-                className="ml-auto rounded-chunky border-4 border-wheat-600 bg-wheat-500 px-8 py-3 font-display text-lg text-white shadow-pop transition active:translate-y-1 active:shadow-none"
+                className={button("wheat", "ml-auto")}
               >
                 {index + 1 >= stepCount ? "Finish" : "Got it!"}
               </button>
@@ -192,20 +233,26 @@ export function LessonPlayer({
           ) : (
             <>
               {phase === "checked" && (
-                <div className="flex items-center gap-3">
-                  <Dobbin mood={mood} size={84} variant="bust" />
+                <div role="status" className="flex items-center gap-3">
+                  <Dobbin mood={mood} size={72} variant="bust" />
                   <div>
                     <p className="font-display text-lg text-wood-800">{bark}</p>
+                    <span className="sr-only">{lastCorrect ? "Correct." : "Incorrect."}</span>
+                    {spellingTip && (
+                      <p className="font-body text-sm text-wood-700">
+                        Close enough! It&apos;s usually spelled <span className="font-semibold">{spellingTip}</span>.
+                      </p>
+                    )}
                     {!lastCorrect && correctAnswerText(exercise) && (
                       <p className="font-body text-sm text-barn-700">
                         Answer: <span className="font-semibold">{correctAnswerText(exercise)}</span>
                         {phoneticFor(correctAnswerText(exercise)) && (
-                          <span className="text-barn-500"> ({phoneticFor(correctAnswerText(exercise))})</span>
+                          <span className="text-barn-700"> ({phoneticFor(correctAnswerText(exercise))})</span>
                         )}
                       </p>
                     )}
-                    {!lastCorrect && exercise.type === "true_false" && exercise.explanation && (
-                      <p className="font-body text-xs text-wood-500">{exercise.explanation}</p>
+                    {exercise.type === "true_false" && exercise.explanation && (
+                      <p className="font-body text-sm text-wood-700">{exercise.explanation}</p>
                     )}
                   </div>
                 </div>
@@ -214,22 +261,21 @@ export function LessonPlayer({
               <div className="ml-auto">
                 {phase === "answering" ? (
                   <button
+                    key="check"
                     type="button"
                     disabled={!ready}
                     onClick={check}
-                    className="rounded-chunky border-4 border-sky-700 bg-sky-500 px-8 py-3 font-display text-lg text-white shadow-pop transition active:translate-y-1 active:shadow-none disabled:cursor-not-allowed disabled:border-wood-300 disabled:bg-wood-200 disabled:text-wood-400 disabled:shadow-none"
+                    className={button("sky")}
                   >
                     Check
                   </button>
                 ) : (
                   <button
+                    key="continue"
                     type="button"
+                    autoFocus
                     onClick={quizContinue}
-                    className={`rounded-chunky border-4 px-8 py-3 font-display text-lg text-white shadow-pop transition active:translate-y-1 active:shadow-none ${
-                      lastCorrect
-                        ? "border-wheat-600 bg-wheat-500"
-                        : "border-barn-700 bg-barn-500"
-                    }`}
+                    className={button(lastCorrect ? "wheat" : "barn")}
                   >
                     {index + 1 >= stepCount ? "Finish" : "Continue"}
                   </button>
@@ -315,10 +361,14 @@ function OutOfHooves({ progress }: { progress: ProgressState }) {
       </p>
       <Link
         href="/"
-        className="rounded-chunky border-4 border-wood-600 bg-wood-500 px-8 py-3 font-display text-lg text-white shadow-pop transition active:translate-y-1 active:shadow-none"
+        className={button("wood")}
       >
         Back to the barn
       </Link>
+      <p className="max-w-md font-body text-wood-700">
+        Still full of oats? <Link href="/practice" className="font-bold text-sky-700 underline">Practice freely</Link>, or{" "}
+        <Link href="/progress" className="font-bold text-sky-700 underline">switch off Hooves</Link>.
+      </p>
     </div>
   );
 }
@@ -330,6 +380,7 @@ function LessonComplete({
   total,
   progress,
   streakBefore,
+  onRestart,
 }: {
   lesson: Lesson;
   correct: number;
@@ -337,13 +388,15 @@ function LessonComplete({
   total: number;
   progress: ProgressState;
   streakBefore: number;
+  onRestart: () => void;
 }) {
+  const upNext = nextLesson(progress);
   const result = { total, correct, mistakes };
   const passed = isLessonPassed(result);
   const streakNow = displayStreak(progress.streak);
   const advancedStreak = streakNow > streakBefore;
   const perfect = mistakes === 0 && passed;
-  const earned = passed ? lessonXp(result, streakNow) : 0;
+  const earned = passed ? lessonXp(result, streakBefore) : 0;
 
   const mood: DobbinMood = perfect || advancedStreak ? "streak" : passed ? "complete" : "incorrect";
 
@@ -363,7 +416,7 @@ function LessonComplete({
       <div className="flex flex-wrap justify-center gap-3">
         <Stat label="Score" value={`${correct}/${total}`} />
         <Stat label="XP earned" value={`+${earned}`} />
-        <Stat label="Hooves left" value={`${progress.energy.hooves}`} />
+        {progress.pace === "steady" && <Stat label="Hooves left" value={`${progress.energy.hooves}`} />}
       </div>
 
       {!passed && (
@@ -372,21 +425,18 @@ function LessonComplete({
         </p>
       )}
 
-      <div className="mt-2 flex gap-3">
-        {!passed && (
-          <Link
-            href={`/lesson/${lesson.lesson_id}`}
-            className="rounded-chunky border-4 border-sky-700 bg-sky-500 px-6 py-3 font-display text-white shadow-pop transition active:translate-y-1 active:shadow-none"
-          >
-            Try again
-          </Link>
+      <div className="mt-2 flex flex-wrap justify-center gap-3">
+        {!passed ? (
+          <button type="button" autoFocus onClick={onRestart} className={button("sky")}>Try again</button>
+        ) : (
+          upNext &&
+          upNext.lesson_id !== lesson.lesson_id && (
+            <Link href={`/lesson/${upNext.lesson_id}`} autoFocus className={button("wheat")}>
+              Next: {upNext.title.replace(/^Milestone: /, "")}
+            </Link>
+          )
         )}
-        <Link
-          href="/"
-          className="rounded-chunky border-4 border-wheat-600 bg-wheat-500 px-8 py-3 font-display text-lg text-white shadow-pop transition active:translate-y-1 active:shadow-none"
-        >
-          Back to the path
-        </Link>
+        <Link href="/" className={button("plain")}>Back to the path</Link>
       </div>
     </div>
   );
@@ -396,7 +446,7 @@ function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="min-w-[6rem] rounded-chunky border-4 border-wood-200 bg-white px-4 py-3 shadow-pop-sm">
       <div className="font-display text-2xl text-wood-800">{value}</div>
-      <div className="font-body text-xs uppercase tracking-wide text-wood-400">{label}</div>
+      <div className="font-body text-xs uppercase tracking-wide text-wood-600">{label}</div>
     </div>
   );
 }

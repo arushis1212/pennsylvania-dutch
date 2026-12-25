@@ -15,7 +15,7 @@
       "vocab": ["nt-mittwoch"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Dunnerschdaag", "meaning": "Thursday", "phonetic": "DUN-ner-shdahg", "vocab": ["nt-dunnerschdaag"], "needsReview": true },
+    { "type": "introduce", "word": "Dunnerschdaag", "meaning": "Thursday", "phonetic": "DUUN-ersh-dawk", "vocab": ["nt-dunnerschdaag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"Thursday\"",
@@ -24,7 +24,7 @@
       "vocab": ["nt-dunnerschdaag"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Freidaag", "meaning": "Friday", "phonetic": "FRY-dahg", "vocab": ["nt-freidaag"], "needsReview": true },
+    { "type": "introduce", "word": "Freidaag", "meaning": "Friday", "phonetic": "FRY-dawk", "vocab": ["nt-freidaag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"Friday\"?",
@@ -33,7 +33,7 @@
       "vocab": ["nt-freidaag"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Samschdaag", "meaning": "Saturday", "phonetic": "SAHMS-dahg", "vocab": ["nt-samschdaag"], "needsReview": true },
+    { "type": "introduce", "word": "Samschdaag", "meaning": "Saturday", "phonetic": "SAHMSH-dawk", "vocab": ["nt-samschdaag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which day comes right after Freidaag?",
@@ -43,13 +43,13 @@
       "needsReview": true
     },
     { "type": "introduce", "word": "heit", "meaning": "today", "phonetic": "hite", "vocab": ["nt-heit"], "needsReview": true },
-    { "type": "introduce", "word": "morge", "meaning": "tomorrow", "phonetic": "MOR-geh", "vocab": ["nt-morge"], "needsReview": true },
+    { "type": "introduce", "word": "mariye", "meaning": "tomorrow", "phonetic": "MAH-ree-yeh", "vocab": ["nt-morge"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"heit\" means today and \"morge\" means tomorrow.",
-      "answer": true,
-      "explanation": "Ya! Heit is today; morge is tomorrow. So \"heit is Freidaag\" means \"today is Friday.\"",
+      "statement": "\"heit\" means tomorrow and \"mariye\" means today.",
+      "answer": false,
+      "explanation": "Nee! Heit is today and mariye is tomorrow. (Mariye with a capital M is \"morning,\" so listen for context.)",
       "vocab": ["nt-heit", "nt-morge", "nt-freidaag"],
       "needsReview": true
     },
@@ -57,7 +57,7 @@
       "type": "word_bank",
       "prompt": "Build the sentence: \"Today is Saturday.\"",
       "answer": ["Heit", "is", "Samschdaag"],
-      "bank": ["Heit", "is", "Samschdaag", "morge", "Freidaag"],
+      "bank": ["Heit", "is", "Samschdaag", "mariye", "Freidaag"],
       "vocab": ["nt-heit", "nt-samschdaag"],
       "needsReview": true
     },

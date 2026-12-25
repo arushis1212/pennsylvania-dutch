@@ -9,8 +9,8 @@
     { "type": "introduce", "word": "Bord", "meaning": "board", "phonetic": "bort", "vocab": ["br-bord"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "The Saag cuts a piece of wood called a:",
-      "options": ["Bord", "Hammer", "Naggel", "Werkzeig"],
+      "prompt": "The Saeg cuts a piece of wood called a:",
+      "options": ["Bord", "Hammer", "Naggel", "Waerkzeich"],
       "answer": "Bord",
       "vocab": ["br-bord", "br-saag"],
       "needsReview": true
@@ -19,17 +19,17 @@
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"beam\" (a big supporting timber)?",
-      "options": ["Balke", "Bord", "Naggel", "Saag"],
+      "options": ["Balke", "Bord", "Naggel", "Saeg"],
       "answer": "Balke",
       "vocab": ["br-balke"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Ledder", "meaning": "ladder", "phonetic": "LED-der", "vocab": ["br-ledder"], "needsReview": true },
+    { "type": "introduce", "word": "Leeder", "meaning": "ladder", "phonetic": "LAY-der", "vocab": ["br-ledder"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "What do you climb to reach up high?",
-      "options": ["Ledder", "Balke", "Bord", "Hammer"],
-      "answer": "Ledder",
+      "options": ["Leeder", "Balke", "Bord", "Hammer"],
+      "answer": "Leeder",
       "vocab": ["br-ledder"],
       "needsReview": true
     },
@@ -37,9 +37,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "You climb a Ledder to reach the Dach.",
-      "answer": true,
-      "explanation": "Ya — the ladder (Ledder) gets you up to the roof (Dach) of the Scheier.",
+      "statement": "You climb a Dach to reach the Leeder.",
+      "answer": false,
+      "explanation": "Nee! You climb the ladder (Leeder) to reach the roof (Dach).",
       "vocab": ["br-ledder", "br-dach"],
       "needsReview": true
     },
@@ -56,7 +56,7 @@
       "pairs": [
         { "deitsh": "Bord", "english": "board" },
         { "deitsh": "Balke", "english": "beam" },
-        { "deitsh": "Ledder", "english": "ladder" },
+        { "deitsh": "Leeder", "english": "ladder" },
         { "deitsh": "Dach", "english": "roof" }
       ],
       "vocab": ["br-bord", "br-balke", "br-ledder", "br-dach"],

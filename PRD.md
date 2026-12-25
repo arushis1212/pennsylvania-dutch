@@ -69,6 +69,7 @@ Note: no audio recordings exist yet (no native speaker on hand). Audio-dependent
 - **XP** per exercise, bonus for streaks/perfect lessons.
 - **Streak counter** for daily use.
 - **Energy system** (reskinned "hearts"): "Hooves" — lose one per mistake. Hooves **regenerate slowly over real time** (e.g., one every few hours), not instantly and not just by waiting a few seconds. This is the primary pacing lever: even a highly motivated user cannot binge the entire tree in one sitting, because running out of Hooves forces a natural break. Avoid making regen so slow it feels punitive — tune during testing.
+- **Optional open pace**: learners who want to study seriously can open every unit and switch off Hooves (Progress & settings). The steady pace above stays the default.
 - **Spaced-repetition review gating**: new units require review accuracy on prior material to stay above a threshold before unlocking, creating a natural "come back and reinforce" loop rather than a straight sprint through new content.
 - **Daily XP goal**: user sets a daily goal; product framing centers on "days opened per week," not speed of completion.
 - **Weekly leaderboard** (league-style, opt-in, anonymized display names, barn-themed tiers — e.g. Barnyard, Farmstead, Homestead, Township — not copied from Duolingo's tier names).
@@ -112,6 +113,6 @@ These are hard constraints, not suggestions:
 - At least one native/heritage speaker has reviewed the first 2 units for accuracy.
 
 ## 11. Open Questions
-- Which orthography convention to standardize on (there are a few in competing use — e.g. Buffington-Barba vs. more phonetic "Deitsh" spellings used by sites like learn-dutch.org).
+- ~~Which orthography convention to standardize on~~ Resolved December 2026: Buffington-Barba-Beam, as used by padutchdictionary.com. Common variants are accepted as typed answers.
 - Whether to eventually seek input/blessing from PA Dutch cultural organizations (e.g. Berks History Center) before wide release.
 - Long-term content sourcing plan — hire a heritage speaker as content consultant?

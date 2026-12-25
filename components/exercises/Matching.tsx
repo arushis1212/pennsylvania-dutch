@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { MatchingExercise } from "@/lib/types";
 import { phoneticFor } from "@/lib/content";
+import { shuffle } from "@/lib/shuffle";
 
 /**
  * Vocabulary Matching - two-column tap-to-pair. Tap a Deitsh word, then its
@@ -11,14 +12,8 @@ import { phoneticFor } from "@/lib/content";
  * this per exercise, so shuffle + state reset cleanly.
  */
 
-function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
+/** How long a wrong pair stays marked before clearing. */
+const WRONG_PAIR_MS = 900;
 
 export function Matching({
   exercise,
@@ -58,13 +53,13 @@ export function Matching({
         setWrong(null);
         setSelLeft(null);
         setSelRight(null);
-      }, 550);
+      }, WRONG_PAIR_MS);
       return () => clearTimeout(t);
     }
   }, [selLeft, selRight]);
 
   function tone(side: "L" | "R", pairIdx: number, selected: boolean) {
-    if (matched.has(pairIdx)) return "border-wheat-500 bg-wheat-100 text-wood-400";
+    if (matched.has(pairIdx)) return "border-wheat-500 bg-wheat-100 text-wood-600";
     if (wrong && ((side === "L" && wrong[0] === pairIdx) || (side === "R" && wrong[1] === pairIdx)))
       return "border-barn-500 bg-barn-100";
     if (selected) return "border-sky-500 bg-sky-100";
@@ -73,7 +68,7 @@ export function Matching({
 
   return (
     <div className="flex flex-col gap-5">
-      <h2 className="font-display text-2xl text-wood-800">{exercise.prompt}</h2>
+      <h1 className="font-display text-2xl text-wood-800">{exercise.prompt}</h1>
 
       <div className="grid grid-cols-2 gap-3">
         {/* Deitsh column */}
@@ -87,11 +82,13 @@ export function Matching({
                 key={pairIdx}
                 type="button"
                 disabled={checked || done}
-                onClick={() => setSelLeft(pairIdx)}
+                aria-disabled={wrong !== null}
+                aria-pressed={selLeft === pairIdx}
+                onClick={() => wrong === null && setSelLeft(pairIdx)}
                 className={`rounded-chunky border-4 px-4 py-3 text-left font-body text-lg font-semibold text-wood-800 shadow-pop-sm transition active:translate-y-0.5 ${tone("L", pairIdx, selLeft === pairIdx)}`}
               >
-                {p.deitsh}
-                {ph && <span className="mt-0.5 block text-sm font-normal text-wood-400">{ph}</span>}
+                <span lang="pdc">{p.deitsh}</span>
+                {ph && <span className="mt-0.5 block text-sm font-normal text-wood-600">{ph}</span>}
               </button>
             );
           })}
@@ -107,7 +104,9 @@ export function Matching({
                 key={pairIdx}
                 type="button"
                 disabled={checked || done}
-                onClick={() => setSelRight(pairIdx)}
+                aria-disabled={wrong !== null}
+                aria-pressed={selRight === pairIdx}
+                onClick={() => wrong === null && setSelRight(pairIdx)}
                 className={`rounded-chunky border-4 px-4 py-3 text-left font-body text-lg font-semibold text-wood-800 shadow-pop-sm transition active:translate-y-0.5 ${tone("R", pairIdx, selRight === pairIdx)}`}
               >
                 {p.english}
@@ -117,8 +116,8 @@ export function Matching({
         </div>
       </div>
 
-      <p className="text-center font-body text-sm text-wood-400">
-        {matched.size} / {exercise.pairs.length} paired
+      <p role="status" className="text-center font-body text-sm text-wood-600">
+        {wrong ? "Not a match. Try again." : `${matched.size} / ${exercise.pairs.length} paired`}
       </p>
     </div>
   );

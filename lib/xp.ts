@@ -16,7 +16,7 @@ export interface LessonResult {
   mistakes: number;
 }
 
-/** XP earned from a completed lesson. */
+/** XP earned from a completed lesson. `currentStreak` is the streak BEFORE this lesson. */
 export function lessonXp(result: LessonResult, currentStreak: number): number {
   const base = result.correct * XP_PER_CORRECT;
   const perfect = result.mistakes === 0 && result.total > 0 ? PERFECT_LESSON_BONUS : 0;

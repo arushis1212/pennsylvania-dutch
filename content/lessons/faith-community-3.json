@@ -10,7 +10,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to go\"",
-      "options": ["geh", "kumme", "esse", "besuche"],
+      "options": ["geh", "kumme", "esse", "bsuche"],
       "answer": "geh",
       "vocab": ["fc-geh"],
       "needsReview": true
@@ -18,17 +18,17 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Mir gehe\" means \"we go.\"",
+      "statement": "\"Mir gehne\" means \"we go.\"",
       "answer": true,
-      "explanation": "Ya — geh is \"to go\": ich geh (I go), mir gehe (we go).",
+      "explanation": "Ya! Geh is \"to go\": ich geh (I go), mir gehne (we go).",
       "vocab": ["fc-geh", "fc-mir"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "kumme", "meaning": "to come", "phonetic": "KOOM-eh", "vocab": ["fc-kumme"], "needsReview": true },
+    { "type": "introduce", "word": "kumme", "meaning": "to come", "phonetic": "KUUM-eh", "vocab": ["fc-kumme"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"to come\"?",
-      "options": ["kumme", "geh", "schwetze", "besuche"],
+      "options": ["kumme", "geh", "schwetze", "bsuche"],
       "answer": "kumme",
       "vocab": ["fc-kumme"],
       "needsReview": true
@@ -38,15 +38,15 @@
       "prompt": "True or False?",
       "statement": "\"Kumm!\" is a friendly way to say \"Come!\"",
       "answer": true,
-      "explanation": "Ya — Kumm! invites someone over: Kumm ins Haus! (Come into the house!)",
+      "explanation": "Ya! Kumm! invites someone over: Kumm ins Haus! (Come into the house!)",
       "vocab": ["fc-kumme"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the sentence: \"We go together.\"",
-      "answer": ["Mir", "gehe", "zamme"],
-      "bank": ["Mir", "gehe", "zamme", "kumme", "mir"],
+      "answer": ["Mir", "gehne", "zamme"],
+      "bank": ["Mir", "gehne", "zamme", "kumme", "mir"],
       "vocab": ["fc-mir", "fc-geh", "md-zamme"],
       "needsReview": true
     },
@@ -60,7 +60,7 @@
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Mir gehe.\"",
+      "prompt": "Translate to English: \"Mir gehne.\"",
       "answer": "we go",
       "acceptedAnswers": ["we are going"],
       "vocab": ["fc-mir", "fc-geh"],
@@ -73,7 +73,7 @@
         { "deitsh": "geh", "english": "to go" },
         { "deitsh": "kumme", "english": "to come" },
         { "deitsh": "mir", "english": "we" },
-        { "deitsh": "besuche", "english": "to visit" }
+        { "deitsh": "bsuche", "english": "to visit" }
       ],
       "vocab": ["fc-geh", "fc-kumme", "fc-mir", "fc-besuche"],
       "needsReview": true

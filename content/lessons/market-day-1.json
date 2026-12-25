@@ -6,31 +6,31 @@
   "subtitle": "Market, stand, buying, money",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Maarik", "meaning": "market", "phonetic": "MAH-rik", "vocab": ["md-maarik"], "needsReview": true },
+    { "type": "introduce", "word": "Marick", "meaning": "market", "phonetic": "MAH-rick", "vocab": ["md-maarik"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"market\"",
-      "options": ["Maarik", "Scheier", "Kich", "Wedder"],
-      "answer": "Maarik",
+      "options": ["Marick", "Scheier", "Kich", "Wedder"],
+      "answer": "Marick",
       "vocab": ["md-maarik"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Schtand", "meaning": "stand", "phonetic": "shtahnt", "vocab": ["md-schtand"], "needsReview": true },
+    { "type": "introduce", "word": "Schtaend", "meaning": "stand", "phonetic": "shtand, as in hand", "vocab": ["md-schtand"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "Where at the Maarik do you set out your goods to sell?",
-      "options": ["Schtand", "Maarik", "Haus", "Feld"],
-      "answer": "Schtand",
+      "prompt": "Where at the Marick do you set out your goods to sell?",
+      "options": ["Schtaend", "Marick", "Haus", "Feld"],
+      "answer": "Schtaend",
       "vocab": ["md-schtand", "md-maarik"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "kaafe", "meaning": "to buy", "phonetic": "KAH-feh", "vocab": ["md-kaafe"], "needsReview": true },
+    { "type": "introduce", "word": "kaafe", "meaning": "to buy", "phonetic": "KAW-feh", "vocab": ["md-kaafe"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Ich kaaf Brot\" means \"I buy bread.\"",
-      "answer": true,
-      "explanation": "Ya — kaafe is \"to buy\": Ich kaaf (I buy).",
+      "statement": "\"Ich kaaf Brot\" means \"I eat bread.\"",
+      "answer": false,
+      "explanation": "Nee! kaafe is \"to buy\": Ich kaaf Brot (I buy bread).",
       "vocab": ["md-kaafe", "fd-brot"],
       "needsReview": true
     },
@@ -45,7 +45,7 @@
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Maarik\"",
+      "prompt": "Translate to English: \"Marick\"",
       "answer": "market",
       "vocab": ["md-maarik"],
       "needsReview": true
@@ -62,8 +62,8 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "Maarik", "english": "market" },
-        { "deitsh": "Schtand", "english": "stand" },
+        { "deitsh": "Marick", "english": "market" },
+        { "deitsh": "Schtaend", "english": "stand" },
         { "deitsh": "kaafe", "english": "to buy" },
         { "deitsh": "Geld", "english": "money" }
       ],

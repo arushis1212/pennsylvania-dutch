@@ -6,12 +6,12 @@
   "subtitle": "Tool, hammer, nail, saw",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Werkzeig", "meaning": "tool", "phonetic": "VERK-tsyg", "vocab": ["br-werkzeig"], "needsReview": true },
+    { "type": "introduce", "word": "Waerkzeich", "meaning": "tool", "phonetic": "VAIRK-tsyekh", "vocab": ["br-werkzeig"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"tool\"",
-      "options": ["Werkzeig", "Scheier", "Kaffi", "Nochber"],
-      "answer": "Werkzeig",
+      "options": ["Waerkzeich", "Scheier", "Kaffi", "Nochber"],
+      "answer": "Waerkzeich",
       "vocab": ["br-werkzeig"],
       "needsReview": true
     },
@@ -19,35 +19,35 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"hammer\"",
-      "options": ["Hammer", "Werkzeig", "Gaul", "Brot"],
+      "options": ["Hammer", "Waerkzeich", "Gaul", "Brot"],
       "answer": "Hammer",
       "vocab": ["br-hammer"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Naggel", "meaning": "nail", "phonetic": "NAH-gel", "vocab": ["br-naggel"], "needsReview": true },
+    { "type": "introduce", "word": "Naggel", "meaning": "nail", "phonetic": "NAH-ghel", "vocab": ["br-naggel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which do you strike with a Hammer?",
-      "options": ["Naggel", "Werkzeig", "Uhr", "Kuh"],
+      "options": ["Naggel", "Waerkzeich", "Uhr", "Kuh"],
       "answer": "Naggel",
       "vocab": ["br-naggel", "br-hammer"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Saag", "meaning": "saw", "phonetic": "sahg", "vocab": ["br-saag"], "needsReview": true },
+    { "type": "introduce", "word": "Saeg", "meaning": "saw", "phonetic": "sayk", "vocab": ["br-saag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which tool cuts a board?",
-      "options": ["Saag", "Naggel", "Hammer", "Werkzeig"],
-      "answer": "Saag",
+      "options": ["Saeg", "Naggel", "Hammer", "Waerkzeich"],
+      "answer": "Saeg",
       "vocab": ["br-saag"],
       "needsReview": true
     },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "A Hammer and a Saag are both a kind of Werkzeig.",
+      "statement": "A Hammer and a Saeg are both a kind of Waerkzeich.",
       "answer": true,
-      "explanation": "Ya — a hammer (Hammer) and a saw (Saag) are both tools (Werkzeig).",
+      "explanation": "Ya! A hammer (Hammer) and a saw (Saeg) are both tools (Waerkzeich).",
       "vocab": ["br-hammer", "br-saag", "br-werkzeig"],
       "needsReview": true
     },
@@ -55,10 +55,10 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "Werkzeig", "english": "tool" },
+        { "deitsh": "Waerkzeich", "english": "tool" },
         { "deitsh": "Hammer", "english": "hammer" },
         { "deitsh": "Naggel", "english": "nail" },
-        { "deitsh": "Saag", "english": "saw" }
+        { "deitsh": "Saeg", "english": "saw" }
       ],
       "vocab": ["br-werkzeig", "br-hammer", "br-naggel", "br-saag"],
       "needsReview": true

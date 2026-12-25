@@ -1,7 +1,7 @@
 {
   "unit": "market-day",
   "lesson_id": "market-day-9",
-  "title": "Milestone: Am Schtand (At the stand)",
+  "title": "Milestone: Am Schtaend (At the stand)",
   "subUnit": "Milestone",
   "subtitle": "A market-day dialogue, buying and selling",
   "milestone": true,
@@ -9,25 +9,25 @@
   "exercises": [
     {
       "type": "multiple_choice",
-      "prompt": "A Kaafer walks up to your Schtand in the morning. You greet them:",
-      "options": ["Guder Mariye", "Gut Nacht", "Ade", "Es regert"],
+      "prompt": "A Kunne walks up to your Schtaend in the morning. You greet them:",
+      "options": ["Guder Mariye", "Gut Nacht", "Mach's gut", "Es reggert"],
       "answer": "Guder Mariye",
       "vocab": ["guder-mariye", "md-kaafer", "md-schtand"],
       "needsReview": true
     },
     {
       "type": "word_bank",
-      "prompt": "The Kaafer says: \"I would like apples.\"",
-      "answer": ["Ich", "hätt", "gern", "Eppel"],
-      "bank": ["Ich", "hätt", "gern", "Eppel", "Brot", "kaaf"],
+      "prompt": "The Kunne says: \"I would like apples.\"",
+      "answer": ["Ich", "hett", "gaern", "Eppel"],
+      "bank": ["Ich", "hett", "gaern", "Eppel", "Brot", "kaaf"],
       "vocab": ["fd-haett-gern", "md-eppel"],
       "needsReview": true
     },
     {
       "type": "word_bank",
-      "prompt": "The Kaafer asks: \"How much does that cost?\"",
-      "answer": ["Wie", "viel", "koscht", "sell"],
-      "bank": ["Wie", "viel", "koscht", "sell", "Daaler", "zamme"],
+      "prompt": "The Kunne asks: \"How much does that cost?\"",
+      "answer": ["Wieviel", "koscht", "sell"],
+      "bank": ["Wieviel", "koscht", "sell", "Daaler", "zamme"],
       "vocab": ["nt-wieviel", "md-koschte", "fh-sell"],
       "needsReview": true
     },
@@ -51,7 +51,7 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "Maarik", "english": "market" },
+        { "deitsh": "Marick", "english": "market" },
         { "deitsh": "kaafe", "english": "to buy" },
         { "deitsh": "verkaafe", "english": "to sell" },
         { "deitsh": "Geld", "english": "money" }
@@ -64,31 +64,31 @@
       "prompt": "True or False?",
       "statement": "\"billich\" (cheap) is the opposite of \"deier\" (expensive).",
       "answer": true,
-      "explanation": "Ya — a good Preis is billich; too high a Preis is deier.",
+      "explanation": "Ya! A good Breis is billich; too high a Breis is deier.",
       "vocab": ["md-billich", "md-deier"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "You have bought all you need. You say:",
-      "options": ["Sell is genunk", "Ich bin hungrich", "Es is kalt", "Wie viel"],
+      "options": ["Sell is genunk", "Ich bin hungrich", "Es is kalt", "Wieviel"],
       "answer": "Sell is genunk",
       "vocab": ["md-genunk", "fh-sell"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
-      "prompt": "The Kaafer says \"Danki.\" You reply:",
-      "options": ["Gern gschehne", "Guder Mariye", "Wie viel", "Nee"],
-      "answer": "Gern gschehne",
+      "prompt": "The Kunne says \"Danki.\" You reply:",
+      "options": ["Gaern gschehne", "Guder Mariye", "Wieviel", "Nee"],
+      "answer": "Gaern gschehne",
       "vocab": ["gern-gschehne", "danki"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the question: \"How much is that all together?\"",
-      "answer": ["Wie", "viel", "macht", "sell", "zamme"],
-      "bank": ["Wie", "viel", "macht", "sell", "zamme", "genunk"],
+      "answer": ["Wieviel", "macht", "sell", "zamme"],
+      "bank": ["Wieviel", "macht", "sell", "zamme", "genunk"],
       "vocab": ["nt-wieviel", "fh-sell", "md-zamme"],
       "needsReview": true
     }

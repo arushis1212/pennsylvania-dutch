@@ -25,7 +25,7 @@
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Der Gaul is groß.\"",
+      "prompt": "Translate to English: \"Der Gaul is gross.\"",
       "answer": "the horse is big",
       "acceptedAnswers": ["the horse is large", "the horse's big"],
       "vocab": ["fa-der", "fa-gaul", "fa-gross"],
@@ -35,7 +35,7 @@
       "type": "word_bank",
       "prompt": "Build the sentence: \"The horse is small.\"",
       "answer": ["Der", "Gaul", "is", "glee"],
-      "bank": ["Der", "Gaul", "is", "glee", "groß", "Kuh"],
+      "bank": ["Der", "Gaul", "is", "glee", "gross", "Kuh"],
       "vocab": ["fa-der", "fa-gaul", "fa-glee"],
       "needsReview": true
     },
@@ -54,9 +54,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Gäul\" is the plural of \"Gaul.\"",
+      "statement": "\"Geil\" is the plural of \"Gaul.\"",
       "answer": true,
-      "explanation": "Ya — one Gaul, many Gäul, just as one Kuh becomes many Kieh.",
+      "explanation": "Ya! One Gaul, many Geil, just as one Kuh becomes many Kieh.",
       "vocab": ["fa-gaeul", "fa-gaul", "fa-kieh", "fa-kuh"],
       "needsReview": true
     },
@@ -70,7 +70,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Everyone helps (helfe) with the Arwet. Which word means \"to work\"?",
-      "options": ["schaffe", "reide", "melke", "fiddere"],
+      "options": ["schaffe", "reide", "melke", "fiedre"],
       "answer": "schaffe",
       "vocab": ["fa-schaffe", "fh-helfe", "fh-arwet"],
       "needsReview": true

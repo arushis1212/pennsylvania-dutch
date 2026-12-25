@@ -9,15 +9,15 @@
   "exercises": [
     {
       "type": "multiple_choice",
-      "prompt": "\"Es is zwelf Uhr — Zeit fer's Middaagesse.\" Which meal is it time for?",
-      "options": ["Middaagesse", "Frühschtick", "Nachtesse", "Kaffi"],
+      "prompt": "\"Es is zwelf Uhr, Zeit fer's Middaagesse.\" Which meal is it time for?",
+      "options": ["Middaagesse", "Mariye-esse", "Nachtesse", "Kaffi"],
       "answer": "Middaagesse",
       "vocab": ["nt-zwelf", "nt-uhr", "fd-middaagesse"],
       "needsReview": true
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Ich hätt gern Kaffi.\"",
+      "prompt": "Translate to English: \"Ich hett gaern Kaffi.\"",
       "answer": "i would like coffee",
       "acceptedAnswers": ["i'd like coffee", "i would like some coffee"],
       "vocab": ["fd-haett-gern", "fd-kaffi"],
@@ -36,7 +36,7 @@
       "prompt": "Match each food to its meaning",
       "pairs": [
         { "deitsh": "Brot", "english": "bread" },
-        { "deitsh": "Kees", "english": "cheese" },
+        { "deitsh": "Kaes", "english": "cheese" },
         { "deitsh": "Supp", "english": "soup" },
         { "deitsh": "Grumbiere", "english": "potatoes" }
       ],
@@ -48,7 +48,7 @@
       "prompt": "True or False?",
       "statement": "Millich (milk) comes from a Kuh.",
       "answer": true,
-      "explanation": "Ya — you melke (milk) the Kuh (cow) to get Millich (milk).",
+      "explanation": "Ya! You melke (milk) the Kuh (cow) to get Millich (milk).",
       "vocab": ["fd-millich", "fa-kuh"],
       "needsReview": true
     },
@@ -71,7 +71,7 @@
     {
       "type": "multiple_choice",
       "prompt": "After a good Nachtesse, you thank your host. You say:",
-      "options": ["Danki", "Sei so gut", "Ade", "Hallo"],
+      "options": ["Danki", "Sei so gut", "Mach's gut", "Hallo"],
       "answer": "Danki",
       "vocab": ["danki", "fd-nachtesse"],
       "needsReview": true
@@ -91,8 +91,8 @@
     {
       "type": "multiple_choice",
       "prompt": "You are hungrich and want cake. You politely say:",
-      "options": ["Ich hätt gern Kuche", "Ich bin Kuche", "Der Kuche is glee", "Wie viel Kuche"],
-      "answer": "Ich hätt gern Kuche",
+      "options": ["Ich hett gaern Kuche", "Ich bin Kuche", "Der Kuche is glee", "Wieviel Kuche"],
+      "answer": "Ich hett gaern Kuche",
       "vocab": ["fd-haett-gern", "fd-kuche"],
       "needsReview": true
     }

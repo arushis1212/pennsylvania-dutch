@@ -10,21 +10,21 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"gathering\"",
-      "options": ["Versammling", "Gmee", "Maarik", "Haus"],
+      "options": ["Versammling", "Gmee", "Marick", "Haus"],
       "answer": "Versammling",
       "vocab": ["fc-versammling"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Kaerrich", "meaning": "church", "phonetic": "KAIR-rikh", "vocab": ["fc-kaerrich"], "needsReview": true },
+    { "type": "introduce", "word": "Kaerich", "meaning": "church", "phonetic": "KAIR-ikh", "vocab": ["fc-kaerrich"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word names the church building?",
-      "options": ["Kaerrich", "Scheier", "Haus", "Schtand"],
-      "answer": "Kaerrich",
+      "options": ["Kaerich", "Scheier", "Haus", "Schtaend"],
+      "answer": "Kaerich",
       "vocab": ["fc-kaerrich"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "singe", "meaning": "to sing", "phonetic": "ZING-eh", "vocab": ["fc-singe"], "needsReview": true },
+    { "type": "introduce", "word": "singe", "meaning": "to sing", "phonetic": "SING-eh", "vocab": ["fc-singe"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"to sing\"?",
@@ -33,13 +33,13 @@
       "vocab": ["fc-singe"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Lied", "meaning": "song", "phonetic": "leed", "vocab": ["fc-lied"], "needsReview": true },
+    { "type": "introduce", "word": "Lied", "meaning": "song", "phonetic": "leet", "vocab": ["fc-lied"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
       "statement": "At a Versammling, the Leit often singe a Lied together.",
       "answer": true,
-      "explanation": "Ya — folks (Leit) sing (singe) a song (Lied) when they gather.",
+      "explanation": "Ya! Folks (Leit) sing (singe) a song (Lied) when they gather.",
       "vocab": ["fc-versammling", "fc-leit", "fc-singe", "fc-lied"],
       "needsReview": true
     },
@@ -64,7 +64,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "Versammling", "english": "gathering" },
-        { "deitsh": "Kaerrich", "english": "church" },
+        { "deitsh": "Kaerich", "english": "church" },
         { "deitsh": "singe", "english": "to sing" },
         { "deitsh": "Lied", "english": "song" }
       ],

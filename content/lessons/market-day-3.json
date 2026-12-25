@@ -6,25 +6,25 @@
   "subtitle": "Cost, dollars, cents, asking the price",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "koschte", "meaning": "to cost", "phonetic": "KOSH-teh", "vocab": ["md-koschte"], "needsReview": true },
+    { "type": "introduce", "word": "koschde", "meaning": "to cost", "phonetic": "KOSH-deh", "vocab": ["md-koschte"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to cost\"",
-      "options": ["koschte", "kaafe", "koche", "trinke"],
-      "answer": "koschte",
+      "options": ["koschde", "kaafe", "koche", "drinke"],
+      "answer": "koschde",
       "vocab": ["md-koschte"],
       "needsReview": true
     },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Wie viel koscht sell?\" means \"How much does that cost?\"",
+      "statement": "\"Wieviel koscht sell?\" means \"How much does that cost?\"",
       "answer": true,
-      "explanation": "Ya — reusing \"wie viel\" (how many/much) with \"koscht\" (costs) and \"sell\" (that): the shopper's key question.",
+      "explanation": "Ya! Reusing \"wieviel\" (how many/much) with \"koscht\" (costs) and \"sell\" (that): the shopper's key question.",
       "vocab": ["md-koschte", "nt-wieviel", "fh-sell"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Daaler", "meaning": "dollar", "phonetic": "DAH-ler", "vocab": ["md-daaler"], "needsReview": true },
+    { "type": "introduce", "word": "Daaler", "meaning": "dollar", "phonetic": "DAW-ler", "vocab": ["md-daaler"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "\"Sell koscht zwee Daaler\" means:",
@@ -37,17 +37,17 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "A hunnert Sent make one Daaler.",
-      "answer": true,
-      "explanation": "Ya — a hundred (hunnert) cents (Sent) make one dollar (Daaler).",
+      "statement": "Zehe Sent make one Daaler.",
+      "answer": false,
+      "explanation": "Nee! It takes hunnert (a hundred) Sent to make one Daaler.",
       "vocab": ["md-sent", "nt-hunnert", "md-daaler"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the question: \"How much does that cost?\"",
-      "answer": ["Wie", "viel", "koscht", "sell"],
-      "bank": ["Wie", "viel", "koscht", "sell", "Daaler", "kaafe"],
+      "answer": ["Wieviel", "koscht", "sell"],
+      "bank": ["Wieviel", "koscht", "sell", "Daaler", "kaafe"],
       "vocab": ["nt-wieviel", "md-koschte", "fh-sell"],
       "needsReview": true
     },
@@ -63,7 +63,7 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "koschte", "english": "to cost" },
+        { "deitsh": "koschde", "english": "to cost" },
         { "deitsh": "Daaler", "english": "dollar" },
         { "deitsh": "Sent", "english": "cent" },
         { "deitsh": "Geld", "english": "money" }

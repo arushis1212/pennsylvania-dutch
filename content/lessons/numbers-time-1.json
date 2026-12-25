@@ -6,7 +6,7 @@
   "subtitle": "Numbers one through five",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "eens", "meaning": "one", "phonetic": "ayns", "vocab": ["nt-eens"], "needsReview": true },
+    { "type": "introduce", "word": "eens", "meaning": "one", "phonetic": "aynss", "vocab": ["nt-eens"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"one\"",
@@ -62,9 +62,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"drei\" comes right after \"zwee\" when counting.",
-      "answer": true,
-      "explanation": "Ya! eens, zwee, drei — one, two, three.",
+      "statement": "\"drei\" comes right before \"zwee\" when counting.",
+      "answer": false,
+      "explanation": "Nee! It goes eens, zwee, drei: one, two, three.",
       "vocab": ["nt-drei", "nt-zwee"],
       "needsReview": true
     },

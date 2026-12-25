@@ -6,21 +6,21 @@
   "subtitle": "Plant, harvest, grow, ground",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "blanze", "meaning": "to plant", "phonetic": "BLAHN-tseh", "vocab": ["ws-blanze"], "needsReview": true },
+    { "type": "introduce", "word": "blanse", "meaning": "to plant", "phonetic": "BLAHN-seh", "vocab": ["ws-blanze"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to plant\"",
-      "options": ["blanze", "ernte", "esse", "schaffe"],
-      "answer": "blanze",
+      "options": ["blanse", "aernde", "esse", "schaffe"],
+      "answer": "blanse",
       "vocab": ["ws-blanze"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "ernte", "meaning": "to harvest", "phonetic": "ERN-teh", "vocab": ["ws-ernte"], "needsReview": true },
+    { "type": "introduce", "word": "aernde", "meaning": "to harvest", "phonetic": "AIRN-deh", "vocab": ["ws-ernte"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"to harvest\"?",
-      "options": ["ernte", "blanze", "wachse", "koche"],
-      "answer": "ernte",
+      "options": ["aernde", "blanse", "wachse", "koche"],
+      "answer": "aernde",
       "vocab": ["ws-ernte"],
       "needsReview": true
     },
@@ -28,9 +28,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "You blanze in the Frühyaahr and ernte in the Harebscht.",
-      "answer": true,
-      "explanation": "Ya — plant (blanze) in spring, let it grow (wachse) all summer, and harvest (ernte) in autumn.",
+      "statement": "You blanse in the Haerbscht and aernde in the Friehyaahr.",
+      "answer": false,
+      "explanation": "Nee! Plant (blanse) in spring, then harvest (aernde) in autumn.",
       "vocab": ["ws-blanze", "ws-fruehyaahr", "ws-ernte", "ws-harebscht"],
       "needsReview": true
     },
@@ -46,8 +46,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the phrase: \"to plant in the garden\"",
-      "answer": ["blanze", "im", "Gaarde"],
-      "bank": ["blanze", "im", "Gaarde", "Feld", "ernte"],
+      "answer": ["blanse", "im", "Gaarde"],
+      "bank": ["blanse", "im", "Gaarde", "Feld", "aernde"],
       "vocab": ["ws-blanze", "fa-gaarde"],
       "needsReview": true
     },
@@ -55,8 +55,8 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "blanze", "english": "to plant" },
-        { "deitsh": "ernte", "english": "to harvest" },
+        { "deitsh": "blanse", "english": "to plant" },
+        { "deitsh": "aernde", "english": "to harvest" },
         { "deitsh": "wachse", "english": "to grow" },
         { "deitsh": "Erd", "english": "ground" }
       ],

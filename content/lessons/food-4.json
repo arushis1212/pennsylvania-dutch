@@ -6,11 +6,11 @@
   "subtitle": "Soup, meat, potatoes, beans",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Supp", "meaning": "soup", "phonetic": "zoop", "vocab": ["fd-supp"], "needsReview": true },
+    { "type": "introduce", "word": "Supp", "meaning": "soup", "phonetic": "suup", "vocab": ["fd-supp"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"soup\"",
-      "options": ["Supp", "Brot", "Kees", "Oi"],
+      "options": ["Supp", "Brot", "Kaes", "Oi"],
       "answer": "Supp",
       "vocab": ["fd-supp"],
       "needsReview": true
@@ -24,13 +24,13 @@
       "vocab": ["fd-fleesch"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Grumbiere", "meaning": "potatoes", "phonetic": "GROOM-beer-eh", "vocab": ["fd-grumbiere"], "needsReview": true },
+    { "type": "introduce", "word": "Grumbiere", "meaning": "potatoes", "phonetic": "GRUUM-beer-eh", "vocab": ["fd-grumbiere"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Grumbiere\" means potatoes.",
-      "answer": true,
-      "explanation": "Ya — Grumbiere (potatoes) are a PA Dutch table staple.",
+      "statement": "\"Grumbiere\" means beans.",
+      "answer": false,
+      "explanation": "Nee! Grumbiere are potatoes. Beans are Bohne.",
       "vocab": ["fd-grumbiere"],
       "needsReview": true
     },

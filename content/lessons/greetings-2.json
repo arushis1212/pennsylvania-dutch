@@ -9,7 +9,7 @@
       "type": "introduce",
       "word": "Guder Mariye",
       "meaning": "Good morning",
-      "phonetic": "GOO-der mah-REE-yeh",
+      "phonetic": "GOO-der MAH-ree-yeh",
       "vocab": ["guder-mariye"],
       "needsReview": true
     },
@@ -25,7 +25,7 @@
       "type": "introduce",
       "word": "Gut Nacht",
       "meaning": "Good night",
-      "phonetic": "goot nahkt",
+      "phonetic": "goot nahkht",
       "vocab": ["gut-nacht"],
       "needsReview": true
     },
@@ -41,7 +41,7 @@
       "type": "introduce",
       "word": "Guder Daag",
       "meaning": "Good day",
-      "phonetic": "GOO-der dahg",
+      "phonetic": "GOO-der dawk",
       "vocab": ["guder-daag"],
       "needsReview": true
     },
@@ -64,14 +64,14 @@
       "type": "introduce",
       "word": "Guder Owed",
       "meaning": "Good evening",
-      "phonetic": "GOO-der OW-ed",
+      "phonetic": "GOO-der OH-vet",
       "vocab": ["guder-owed"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Select \"Good evening\"",
-      "options": ["Guder Owed", "Guder Mariye", "Gut Nacht", "Ade"],
+      "options": ["Guder Owed", "Guder Mariye", "Gut Nacht", "Mach's gut"],
       "answer": "Guder Owed",
       "vocab": ["guder-owed"],
       "needsReview": true

@@ -6,7 +6,7 @@
   "subtitle": "Pig, chicken, rooster",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Sau", "meaning": "pig", "phonetic": "zow", "vocab": ["fa-sau"], "needsReview": true },
+    { "type": "introduce", "word": "Sau", "meaning": "pig", "phonetic": "sow, as in cow", "vocab": ["fa-sau"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"pig\"",
@@ -15,7 +15,7 @@
       "vocab": ["fa-sau"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Hinkel", "meaning": "chicken", "phonetic": "HINK-el", "vocab": ["fa-hinkel"], "needsReview": true },
+    { "type": "introduce", "word": "Hinkel", "meaning": "chicken", "phonetic": "HING-kel", "vocab": ["fa-hinkel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"chicken\"",
@@ -24,7 +24,7 @@
       "vocab": ["fa-hinkel"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Haahne", "meaning": "rooster", "phonetic": "HAH-neh", "vocab": ["fa-haahne"], "needsReview": true },
+    { "type": "introduce", "word": "Haahne", "meaning": "rooster", "phonetic": "HAW-neh", "vocab": ["fa-haahne"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"rooster\"?",
@@ -36,9 +36,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Hinkel\" means \"chicken.\"",
-      "answer": true,
-      "explanation": "Ya! A Hinkel is a hen; the Haahne is the rooster who crows at Mariye (morning).",
+      "statement": "\"Hinkel\" means \"rooster.\"",
+      "answer": false,
+      "explanation": "Nee! A Hinkel is a chicken. The rooster, crowing at dawn, is the Haahne.",
       "vocab": ["fa-hinkel", "fa-haahne"],
       "needsReview": true
     },

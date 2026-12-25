@@ -41,14 +41,14 @@
       "type": "introduce",
       "word": "Gut, danki",
       "meaning": "Good, thank you",
-      "phonetic": "goot DAHN-kee",
+      "phonetic": "goot DAHNG-kee",
       "vocab": ["gut-danki"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Someone asks \"Wie bischt du?\" A good reply is:",
-      "options": ["Gut, danki", "Ade", "Nee", "Hallo"],
+      "options": ["Gut, danki", "Mach's gut", "Nee", "Hallo"],
       "answer": "Gut, danki",
       "vocab": ["gut-danki"],
       "needsReview": true
@@ -65,14 +65,14 @@
       "type": "introduce",
       "word": "Danki",
       "meaning": "Thank you",
-      "phonetic": "DAHN-kee",
+      "phonetic": "DAHNG-kee",
       "vocab": ["danki"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Which means \"Thank you\"?",
-      "options": ["Danki", "Wilkumm", "Nee", "Ya"],
+      "options": ["Danki", "Willkumm", "Nee", "Ya"],
       "answer": "Danki",
       "vocab": ["danki"],
       "needsReview": true
@@ -107,9 +107,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Danki\" means \"thank you.\"",
-      "answer": true,
-      "explanation": "Ya! Danki is how you say thank you.",
+      "statement": "\"Danki\" means \"goodbye.\"",
+      "answer": false,
+      "explanation": "Nee! Danki is how you say \"thank you.\"",
       "vocab": ["danki"],
       "needsReview": true
     }

@@ -1,23 +1,23 @@
 {
   "unit": "greetings",
   "lesson_id": "greetings-4",
-  "title": "Danki & Wilkumm",
+  "title": "Danki & Willkumm",
   "subtitle": "Please, thank you, welcome",
   "reviewStatus": "pending",
   "exercises": [
     {
       "type": "introduce",
-      "word": "Wilkumm",
+      "word": "Willkumm",
       "meaning": "Welcome",
-      "phonetic": "VIL-kum",
+      "phonetic": "VIL-kuum",
       "vocab": ["wilkumm"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Select \"Welcome\"",
-      "options": ["Wilkumm", "Danki", "Ade", "Nee"],
-      "answer": "Wilkumm",
+      "options": ["Willkumm", "Danki", "Mach's gut", "Nee"],
+      "answer": "Willkumm",
       "vocab": ["wilkumm"],
       "needsReview": true
     },
@@ -25,31 +25,31 @@
       "type": "introduce",
       "word": "Sei so gut",
       "meaning": "Please",
-      "phonetic": "sigh soh goot",
+      "phonetic": "sy soh GOOT",
       "vocab": ["sei-so-gut"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Select \"Please\"",
-      "options": ["Sei so gut", "Gern gschehne", "Ade", "Ya"],
+      "options": ["Sei so gut", "Gaern gschehne", "Mach's gut", "Ya"],
       "answer": "Sei so gut",
       "vocab": ["sei-so-gut"],
       "needsReview": true
     },
     {
       "type": "introduce",
-      "word": "Gern gschehne",
+      "word": "Gaern gschehne",
       "meaning": "You're welcome",
-      "phonetic": "gairn g'SHAY-neh",
+      "phonetic": "gairn G'SHAY-neh",
       "vocab": ["gern-gschehne"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Someone says \"Danki.\" You reply:",
-      "options": ["Gern gschehne", "Wie bischt du?", "Nee", "Guder Owed"],
-      "answer": "Gern gschehne",
+      "options": ["Gaern gschehne", "Wie bischt du?", "Nee", "Guder Owed"],
+      "answer": "Gaern gschehne",
       "vocab": ["gern-gschehne"],
       "needsReview": true
     },
@@ -65,14 +65,14 @@
       "type": "introduce",
       "word": "Es dutt mer leed",
       "meaning": "I'm sorry",
-      "phonetic": "es doot mer layd",
+      "phonetic": "ess duut mer LAYT",
       "vocab": ["es-dutt-mer-leed"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Which means \"I'm sorry\"?",
-      "options": ["Es dutt mer leed", "Wilkumm", "Gut, danki", "Gut Nacht"],
+      "options": ["Es dutt mer leed", "Willkumm", "Gut, danki", "Gut Nacht"],
       "answer": "Es dutt mer leed",
       "vocab": ["es-dutt-mer-leed"],
       "needsReview": true
@@ -80,15 +80,15 @@
     {
       "type": "word_bank",
       "prompt": "Build: \"You're welcome\"",
-      "answer": ["Gern", "gschehne"],
-      "bank": ["Gern", "gschehne", "Danki", "Wilkumm"],
+      "answer": ["Gaern", "gschehne"],
+      "bank": ["Gaern", "gschehne", "Danki", "Willkumm"],
       "vocab": ["gern-gschehne"],
       "needsReview": true
     },
     {
       "type": "translate",
       "prompt": "Translate to Pennsylvania Dutch: \"Welcome\"",
-      "answer": "Wilkumm",
+      "answer": "Willkumm",
       "acceptedAnswers": ["Willkumm"],
       "vocab": ["wilkumm"],
       "needsReview": true

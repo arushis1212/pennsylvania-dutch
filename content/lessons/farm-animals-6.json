@@ -10,7 +10,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"stable\"",
-      "options": ["Schtall", "Scheier", "Feld", "Zau"],
+      "options": ["Schtall", "Scheier", "Feld", "Fens"],
       "answer": "Schtall",
       "vocab": ["fa-schtall"],
       "needsReview": true
@@ -24,7 +24,7 @@
       "vocab": ["fa-hoi"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Silo", "meaning": "silo", "phonetic": "SIGH-loh", "vocab": ["fa-silo"], "needsReview": true },
+    { "type": "introduce", "word": "Silo", "meaning": "silo", "phonetic": "SY-loh", "vocab": ["fa-silo"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"silo\"?",
@@ -33,11 +33,11 @@
       "vocab": ["fa-silo"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Waage", "meaning": "wagon", "phonetic": "VAH-geh", "vocab": ["fa-waage"], "needsReview": true },
+    { "type": "introduce", "word": "Waage", "meaning": "wagon", "phonetic": "VAW-gheh", "vocab": ["fa-waage"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"wagon\"",
-      "options": ["Waage", "Silo", "Hoi", "Zau"],
+      "options": ["Waage", "Silo", "Hoi", "Fens"],
       "answer": "Waage",
       "vocab": ["fa-waage"],
       "needsReview": true
@@ -45,9 +45,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Hoi\" means \"hay.\"",
-      "answer": true,
-      "explanation": "Ya! The Gäul eat Hoi in the Schtall, and the extra is stored high in the Scheier.",
+      "statement": "\"Hoi\" means \"field.\"",
+      "answer": false,
+      "explanation": "Nee! Hoi is hay. The Geil munch it in the Schtall.",
       "vocab": ["fa-hoi", "fa-gaeul", "fa-schtall"],
       "needsReview": true
     },

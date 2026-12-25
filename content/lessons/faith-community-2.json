@@ -15,20 +15,20 @@
       "vocab": ["fc-gascht"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "besuche", "meaning": "to visit", "phonetic": "be-ZOOKH-eh", "vocab": ["fc-besuche"], "needsReview": true },
+    { "type": "introduce", "word": "bsuche", "meaning": "to visit", "phonetic": "B'SOO-kheh", "vocab": ["fc-besuche"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"to visit\"?",
-      "options": ["besuche", "esse", "kaafe", "helfe"],
-      "answer": "besuche",
+      "options": ["bsuche", "esse", "kaafe", "helfe"],
+      "answer": "bsuche",
       "vocab": ["fc-besuche"],
       "needsReview": true
     },
     { "type": "introduce", "word": "schwetze", "meaning": "to talk", "phonetic": "SHVET-seh", "vocab": ["fc-schwetze"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "When a Gascht comes over, the Leit like to:",
-      "options": ["schwetze", "besuche", "koche", "verkaafe"],
+      "prompt": "A Gascht comes over, and the Leit like to talk. Which word means \"to talk\"?",
+      "options": ["schwetze", "bsuche", "kaafe", "verkaafe"],
       "answer": "schwetze",
       "vocab": ["fc-schwetze", "fc-gascht"],
       "needsReview": true
@@ -37,17 +37,17 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"mir\" means \"we.\"",
-      "answer": true,
-      "explanation": "Ya — mir besuche der Nochber (we visit the neighbor).",
+      "statement": "\"mir\" means \"they.\"",
+      "answer": false,
+      "explanation": "Nee! mir means \"we\": mir bsuche der Nochber (we visit the neighbor).",
       "vocab": ["fc-mir", "fc-besuche", "fc-nochber"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the sentence: \"We visit the neighbor.\"",
-      "answer": ["Mir", "besuche", "der", "Nochber"],
-      "bank": ["Mir", "besuche", "der", "Nochber", "Freind", "schwetze"],
+      "answer": ["Mir", "bsuche", "der", "Nochber"],
+      "bank": ["Mir", "bsuche", "der", "Nochber", "Freind", "schwetze"],
       "vocab": ["fc-mir", "fc-besuche", "fc-nochber"],
       "needsReview": true
     },
@@ -63,7 +63,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "Gascht", "english": "guest" },
-        { "deitsh": "besuche", "english": "to visit" },
+        { "deitsh": "bsuche", "english": "to visit" },
         { "deitsh": "schwetze", "english": "to talk" },
         { "deitsh": "mir", "english": "we" }
       ],
