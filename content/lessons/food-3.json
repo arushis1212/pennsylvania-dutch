@@ -15,7 +15,7 @@
       "vocab": ["fd-brot"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Budder", "meaning": "butter", "phonetic": "BUD-der", "vocab": ["fd-budder"], "needsReview": true },
+    { "type": "introduce", "word": "Budder", "meaning": "butter", "phonetic": "BUUD-er", "vocab": ["fd-budder"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"butter\"",
@@ -29,16 +29,16 @@
       "prompt": "True or False?",
       "statement": "Budder is spread on Brot.",
       "answer": true,
-      "explanation": "Ya — butter (Budder) on bread (Brot) is a simple staple.",
+      "explanation": "Ya! Butter (Budder) on bread (Brot) is a simple staple.",
       "vocab": ["fd-budder", "fd-brot"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Kees", "meaning": "cheese", "phonetic": "kayss", "vocab": ["fd-kees"], "needsReview": true },
+    { "type": "introduce", "word": "Kaes", "meaning": "cheese", "phonetic": "kayss", "vocab": ["fd-kees"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"cheese\"?",
-      "options": ["Kees", "Budder", "Brot", "Wasser"],
-      "answer": "Kees",
+      "options": ["Kaes", "Budder", "Brot", "Wasser"],
+      "answer": "Kaes",
       "vocab": ["fd-kees"],
       "needsReview": true
     },
@@ -46,7 +46,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"egg\"",
-      "options": ["Oi", "Kees", "Budder", "Brot"],
+      "options": ["Oi", "Kaes", "Budder", "Brot"],
       "answer": "Oi",
       "vocab": ["fd-oi"],
       "needsReview": true
@@ -54,8 +54,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the sentence: \"I eat cheese.\"",
-      "answer": ["Ich", "ess", "Kees"],
-      "bank": ["Ich", "ess", "Kees", "Brot", "drink"],
+      "answer": ["Ich", "ess", "Kaes"],
+      "bank": ["Ich", "ess", "Kaes", "Brot", "drink"],
       "vocab": ["fd-esse", "fd-kees"],
       "needsReview": true
     },
@@ -72,7 +72,7 @@
       "pairs": [
         { "deitsh": "Brot", "english": "bread" },
         { "deitsh": "Budder", "english": "butter" },
-        { "deitsh": "Kees", "english": "cheese" },
+        { "deitsh": "Kaes", "english": "cheese" },
         { "deitsh": "Oi", "english": "egg" }
       ],
       "vocab": ["fd-brot", "fd-budder", "fd-kees", "fd-oi"],

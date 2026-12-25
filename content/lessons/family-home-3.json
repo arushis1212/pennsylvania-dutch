@@ -15,7 +15,7 @@
       "vocab": ["fh-grossmammi"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Grossdaadi", "meaning": "grandfather", "phonetic": "GROHSS-dah-dee", "vocab": ["fh-grossdaadi"], "needsReview": true },
+    { "type": "introduce", "word": "Grossdaadi", "meaning": "grandfather", "phonetic": "GROHSS-daw-dee", "vocab": ["fh-grossdaadi"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"grandfather\"",
@@ -32,7 +32,7 @@
       "vocab": ["fh-grossmammi"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Onkel", "meaning": "uncle", "phonetic": "OHN-kel", "vocab": ["fh-onkel"], "needsReview": true },
+    { "type": "introduce", "word": "Onkel", "meaning": "uncle", "phonetic": "ONG-kel", "vocab": ["fh-onkel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"uncle\"?",

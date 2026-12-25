@@ -6,7 +6,7 @@
   "subtitle": "Build, lift, measure, wall",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "baue", "meaning": "to build", "phonetic": "BAU-eh", "vocab": ["br-baue"], "needsReview": true },
+    { "type": "introduce", "word": "baue", "meaning": "to build", "phonetic": "BOW-eh", "vocab": ["br-baue"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to build\"",
@@ -20,7 +20,7 @@
       "prompt": "True or False?",
       "statement": "\"Mir baue en Scheier\" means \"We build a barn.\"",
       "answer": true,
-      "explanation": "Ya — baue (to build): mir baue (we build), reusing mir (we) and Scheier (barn).",
+      "explanation": "Ya! Baue (to build): mir baue (we build), reusing mir (we) and Scheier (barn).",
       "vocab": ["br-baue", "fc-mir", "fa-scheier"],
       "needsReview": true
     },
@@ -33,11 +33,11 @@
       "vocab": ["br-hewe", "br-balke"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "messe", "meaning": "to measure", "phonetic": "MES-seh", "vocab": ["br-messe"], "needsReview": true },
+    { "type": "introduce", "word": "messe", "meaning": "to measure", "phonetic": "MESS-eh", "vocab": ["br-messe"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Before you cut a Bord, you should:",
-      "options": ["messe", "hewe", "Saag", "trinke"],
+      "options": ["messe", "hewe", "Saeg", "drinke"],
       "answer": "messe",
       "vocab": ["br-messe", "br-bord"],
       "needsReview": true
@@ -48,7 +48,7 @@
       "prompt": "True or False?",
       "statement": "You hewe (lift) the Balke to build a Wand.",
       "answer": true,
-      "explanation": "Ya — lift (hewe) the beam (Balke) into place to raise a wall (Wand).",
+      "explanation": "Ya! Lift (hewe) the beam (Balke) into place to raise a wall (Wand).",
       "vocab": ["br-hewe", "br-balke", "br-wand"],
       "needsReview": true
     },

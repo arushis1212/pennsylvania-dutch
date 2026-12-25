@@ -10,7 +10,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"wind\"",
-      "options": ["Wind", "Rege", "Schnee", "Sunn"],
+      "options": ["Wind", "Regge", "Schnee", "Sunn"],
       "answer": "Wind",
       "vocab": ["ws-wind"],
       "needsReview": true
@@ -24,7 +24,7 @@
       "vocab": ["ws-wolk"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Himmel", "meaning": "sky", "phonetic": "HIM-mel", "vocab": ["ws-himmel"], "needsReview": true },
+    { "type": "introduce", "word": "Himmel", "meaning": "sky", "phonetic": "HIM-el", "vocab": ["ws-himmel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Where do the Sunn and the Wolk appear?",
@@ -33,7 +33,7 @@
       "vocab": ["ws-himmel", "ws-sunn", "ws-wolk"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Schtarm", "meaning": "storm", "phonetic": "shtarm", "vocab": ["ws-schtarm"], "needsReview": true },
+    { "type": "introduce", "word": "Schtarm", "meaning": "storm", "phonetic": "shtahrm", "vocab": ["ws-schtarm"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"storm\"?",
@@ -42,13 +42,13 @@
       "vocab": ["ws-schtarm"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Dunner", "meaning": "thunder", "phonetic": "DUN-ner", "vocab": ["ws-dunner"], "needsReview": true },
+    { "type": "introduce", "word": "Dunner", "meaning": "thunder", "phonetic": "DUUN-er", "vocab": ["ws-dunner"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
       "statement": "In a Schtarm you often hear Dunner.",
       "answer": true,
-      "explanation": "Ya — a storm (Schtarm) brings wind (Wind) and thunder (Dunner).",
+      "explanation": "Ya! A storm (Schtarm) brings wind (Wind) and thunder (Dunner).",
       "vocab": ["ws-schtarm", "ws-dunner"],
       "needsReview": true
     },

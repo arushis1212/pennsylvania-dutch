@@ -24,7 +24,7 @@
       "vocab": ["fa-kuh"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Hund", "meaning": "dog", "phonetic": "hoont", "vocab": ["fa-hund"], "needsReview": true },
+    { "type": "introduce", "word": "Hund", "meaning": "dog", "phonetic": "huunt", "vocab": ["fa-hund"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"dog\"?",

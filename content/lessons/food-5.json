@@ -19,7 +19,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"pie\"",
-      "options": ["Boi", "Kuche", "Supp", "Kees"],
+      "options": ["Boi", "Kuche", "Supp", "Kaes"],
       "answer": "Boi",
       "vocab": ["fd-boi"],
       "needsReview": true
@@ -27,13 +27,13 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Kuche\" means cake and \"Boi\" means pie.",
-      "answer": true,
-      "explanation": "Ya! Kuche is cake; Boi is pie — think shoofly Boi cooling on the sill.",
+      "statement": "\"Kuche\" means pie and \"Boi\" means cake.",
+      "answer": false,
+      "explanation": "Nee! Kuche is cake and Boi is pie. Boi even sounds a bit like \"pie.\"",
       "vocab": ["fd-kuche", "fd-boi"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Zucker", "meaning": "sugar", "phonetic": "TSOOK-er", "vocab": ["fd-zucker"], "needsReview": true },
+    { "type": "introduce", "word": "Zucker", "meaning": "sugar", "phonetic": "TSUUK-er", "vocab": ["fd-zucker"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"sugar\"?",
@@ -42,12 +42,12 @@
       "vocab": ["fd-zucker"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Honich", "meaning": "honey", "phonetic": "HOH-nikh", "vocab": ["fd-honich"], "needsReview": true },
+    { "type": "introduce", "word": "Hunnich", "meaning": "honey", "phonetic": "HUUN-ikh", "vocab": ["fd-honich"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"honey\"",
-      "options": ["Honich", "Zucker", "Boi", "Kuche"],
-      "answer": "Honich",
+      "options": ["Hunnich", "Zucker", "Boi", "Kuche"],
+      "answer": "Hunnich",
       "vocab": ["fd-honich"],
       "needsReview": true
     },
@@ -73,7 +73,7 @@
         { "deitsh": "Kuche", "english": "cake" },
         { "deitsh": "Boi", "english": "pie" },
         { "deitsh": "Zucker", "english": "sugar" },
-        { "deitsh": "Honich", "english": "honey" }
+        { "deitsh": "Hunnich", "english": "honey" }
       ],
       "vocab": ["fd-kuche", "fd-boi", "fd-zucker", "fd-honich"],
       "needsReview": true

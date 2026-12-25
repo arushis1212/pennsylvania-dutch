@@ -3,8 +3,10 @@
 import { Fragment } from "react";
 import Link from "next/link";
 import { UNITS } from "@/content/units";
-import { getLessonsForUnit, vocabIdsForUnit } from "@/lib/content";
-import { ProgressState, unitMastery } from "@/lib/progress";
+import { getLessonsForUnit } from "@/lib/content";
+import type { ProgressState } from "@/lib/progress";
+import { gateProgress, unitAvailability } from "@/lib/unitGate";
+import { topicForUnit } from "@/lib/topics";
 import { MOTIF_ICONS, MotifKey, HexSign, QuiltBand } from "@/components/Motifs";
 import type { Lesson, UnitMeta } from "@/lib/types";
 
@@ -17,26 +19,6 @@ const LESSON_STOP_ICONS: MotifKey[] = ["barn", "garden", "loom", "waterwheel", "
 const STOP_OFFSETS = [-58, 66, -74, 44, -62, 78, -50, 70, -80, 52, -64, 72];
 const stopOffset = (i: number) => STOP_OFFSETS[i % STOP_OFFSETS.length];
 
-type Availability = "available" | "locked" | "coming_soon";
-
-/** Live availability of a unit: content + the review-accuracy unlock gate. */
-function unitAvailability(unit: UnitMeta, progress: ProgressState): Availability {
-  if (getLessonsForUnit(unit.id).length === 0) return "coming_soon";
-  if (!unit.unlockAfter) return "available";
-  return gateMet(progress, unit.unlockAfter, unit.unlockAccuracy ?? 0) ? "available" : "locked";
-}
-
-/** Has the learner mastered the prior unit to the required threshold? */
-function gateMet(progress: ProgressState, priorUnitId: string, threshold: number): boolean {
-  return unitMastery(progress, vocabIdsForUnit(priorUnitId)) >= threshold;
-}
-
-/** Progress (0-1) toward a unit's unlock gate, for the locked-state meter. */
-function gateProgress(progress: ProgressState, priorUnitId: string, threshold: number): number {
-  const mastery = unitMastery(progress, vocabIdsForUnit(priorUnitId));
-  return Math.min(1, mastery / (threshold || 1));
-}
-
 export function LearningPath({ progress }: { progress: ProgressState }) {
   return (
     <div className="mx-auto max-w-2xl px-4 pb-24">
@@ -44,11 +26,6 @@ export function LearningPath({ progress }: { progress: ProgressState }) {
         <UnitSection key={unit.id} unit={unit} unitNumber={i + 1} progress={progress} />
       ))}
 
-      {/* Tucked-away factual note (not a prominent callout) */}
-      <p className="mx-auto mt-10 max-w-xl text-center font-body text-xs leading-relaxed text-wood-300">
-        PA Dutch has no single standard spelling, so we teach one common phonetic version. The
-        pronunciation guides in parentheses stand in for audio. Content is community-review pending.
-      </p>
     </div>
   );
 }
@@ -67,6 +44,7 @@ function UnitSection({
   const doneCount = lessons.filter((l) => progress.completedLessons.includes(l.lesson_id)).length;
   const pct = lessons.length ? Math.round((doneCount / lessons.length) * 100) : 0;
   const Icon = MOTIF_ICONS[unit.motif];
+  const topic = topicForUnit(unit.id);
 
   return (
     <section className="mt-12 first:mt-6">
@@ -75,7 +53,7 @@ function UnitSection({
         className={`relative overflow-hidden rounded-chunky border-4 shadow-card ${
           avail === "available"
             ? "border-barn-700 bg-barn-500 text-white"
-            : "border-wood-300 bg-wood-100 text-wood-500"
+            : "border-wood-300 bg-wood-100 text-wood-600"
         }`}
       >
         <div className="flex items-center gap-3 px-5 py-4">
@@ -89,7 +67,7 @@ function UnitSection({
           <div className="flex-1">
             <p
               className={`font-body text-xs font-semibold uppercase tracking-widest ${
-                avail === "available" ? "text-white/80" : "text-wood-400"
+                avail === "available" ? "text-white" : "text-wood-600"
               }`}
             >
               Unit {unitNumber}
@@ -111,6 +89,14 @@ function UnitSection({
         )}
         <QuiltBand />
       </div>
+
+      {topic && (
+        <p className="mt-2 text-right font-body text-sm">
+          <Link href={`/words/${topic.slug}`} className="font-bold text-sky-700 underline-offset-2 hover:underline">
+            See the {topic.name.toLowerCase()} word list
+          </Link>
+        </p>
+      )}
 
       {avail === "available" ? (
         <UnitTrail lessons={lessons} progress={progress} />
@@ -160,11 +146,11 @@ function UnitTrail({ lessons, progress }: { lessons: Lesson[]; progress: Progres
 
 function MilestoneSignpost({ label }: { label: string }) {
   return (
-    <div className="relative z-10 mb-1 mt-4">
+    <li className="relative z-10 mb-1 mt-4">
       <span className="rounded-full border-2 border-sky-300 bg-cream px-4 py-1 font-display text-sm uppercase tracking-wide text-sky-700 shadow-sm">
         {label}
       </span>
-    </div>
+    </li>
   );
 }
 
@@ -223,10 +209,11 @@ function LessonStop({ lesson, index, done }: { lesson: Lesson; index: number; do
       </span>
       <span
         className={`flex h-6 w-6 -mt-4 items-center justify-center rounded-full border-2 text-xs font-bold text-white ${
-          done ? "border-wheat-600 bg-wheat-500" : "border-barn-700 bg-barn-500"
+          done ? "border-wheat-700 bg-wheat-700" : "border-barn-700 bg-barn-500"
         }`}
       >
         {done ? "✓" : index + 1}
+        {done && <span className="sr-only"> Completed:</span>}
       </span>
       <span className="relative z-10 max-w-[11rem] rounded-full bg-cream px-3 py-0.5 text-center font-body text-sm font-semibold text-wood-700 shadow-sm">
         {lesson.title}
@@ -236,18 +223,18 @@ function LessonStop({ lesson, index, done }: { lesson: Lesson; index: number; do
 }
 
 function LockedNote({ unit, progress }: { unit: UnitMeta; progress: ProgressState }) {
-  const g = unit.unlockAfter ? gateProgress(progress, unit.unlockAfter, unit.unlockAccuracy ?? 0) : 0;
+  const g = gateProgress(unit, progress);
   const priorTitle = UNITS.find((u) => u.id === unit.unlockAfter)?.title ?? "the prior unit";
   return (
     <div className="mt-4 rounded-chunky border-4 border-dashed border-wood-200 bg-cream/70 px-5 py-5 text-center">
       <p className="font-body text-wood-600">
-        Unlocks at {Math.round((unit.unlockAccuracy ?? 0) * 100)}% review accuracy on {priorTitle}.
+        Opens once you know about {Math.round((unit.unlockAccuracy ?? 0) * 100)}% of the words in {priorTitle}.
       </p>
       <div className="mx-auto mt-3 h-3 w-full max-w-sm overflow-hidden rounded-full border-2 border-wood-300 bg-white">
         <div className="h-full rounded-full bg-sky-500 transition-all" style={{ width: `${Math.min(100, g * 100)}%` }} />
       </div>
-      <p className="mt-2 font-body text-xs text-wood-400">
-        Keep reviewing {priorTitle} in the Daily Hex to open this one.
+      <p className="mt-2 font-body text-xs text-wood-600">
+        In a hurry? <Link href="/progress" className="font-bold text-sky-700 underline">Open every unit</Link>.
       </p>
     </div>
   );
@@ -256,8 +243,8 @@ function LockedNote({ unit, progress }: { unit: UnitMeta; progress: ProgressStat
 function ComingSoonNote({ blurb }: { blurb: string }) {
   return (
     <div className="mt-4 rounded-chunky border-4 border-dashed border-wood-200 bg-cream/60 px-5 py-5 text-center">
-      <p className="font-body text-wood-500">{blurb}</p>
-      <p className="mt-1 font-body text-xs text-wood-400">Lessons coming soon. Dobbin is still hitching up the buggy.</p>
+      <p className="font-body text-wood-600">{blurb}</p>
+      <p className="mt-1 font-body text-xs text-wood-600">Lessons coming soon. Dobbin is still hitching up the buggy.</p>
     </div>
   );
 }

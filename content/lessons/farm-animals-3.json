@@ -15,12 +15,12 @@
       "vocab": ["fa-schof"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Gees", "meaning": "goat", "phonetic": "gayss", "vocab": ["fa-gees"], "needsReview": true },
+    { "type": "introduce", "word": "Geess", "meaning": "goat", "phonetic": "gayss", "vocab": ["fa-gees"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"goat\"",
-      "options": ["Gees", "Schof", "Kuh", "Katz"],
-      "answer": "Gees",
+      "options": ["Geess", "Schof", "Kuh", "Katz"],
+      "answer": "Geess",
       "vocab": ["fa-gees"],
       "needsReview": true
     },
@@ -28,7 +28,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"duck\"?",
-      "options": ["Ent", "Gees", "Hinkel", "Haahne"],
+      "options": ["Ent", "Geess", "Hinkel", "Haahne"],
       "answer": "Ent",
       "vocab": ["fa-ent"],
       "needsReview": true
@@ -43,9 +43,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Gees\" means \"duck.\"",
+      "statement": "\"Geess\" means \"duck.\"",
       "answer": false,
-      "explanation": "Nee — Gees is a goat, and Ent is a duck.",
+      "explanation": "Nee! Geess is a goat, and Ent is a duck.",
       "vocab": ["fa-gees", "fa-ent"],
       "needsReview": true
     },
@@ -53,7 +53,7 @@
       "type": "word_bank",
       "prompt": "Build the phrase: \"my sheep\"",
       "answer": ["mei", "Schof"],
-      "bank": ["mei", "Schof", "Gees", "Ent"],
+      "bank": ["mei", "Schof", "Geess", "Ent"],
       "vocab": ["fh-mei", "fa-schof"],
       "needsReview": true
     },
@@ -62,7 +62,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "Schof", "english": "sheep" },
-        { "deitsh": "Gees", "english": "goat" },
+        { "deitsh": "Geess", "english": "goat" },
         { "deitsh": "Ent", "english": "duck" },
         { "deitsh": "Haahne", "english": "rooster" }
       ],

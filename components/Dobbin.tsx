@@ -1,4 +1,4 @@
-"use client";
+import Image from "next/image";
 
 /**
  * Dobbin - the Deitsh mascot. Now rendered from REAL illustrated PNG artwork in
@@ -39,6 +39,7 @@ export function Dobbin({
   size = 160,
   variant = "full",
   className = "",
+  priority = false,
 }: {
   mood?: DobbinMood;
   size?: number;
@@ -49,6 +50,8 @@ export function Dobbin({
    */
   variant?: "full" | "bust";
   className?: string;
+  /** Load eagerly - set on the one Dobbin visible at first paint. */
+  priority?: boolean;
 }) {
   const pose = POSE[mood] ?? POSE.idle;
 
@@ -68,11 +71,11 @@ export function Dobbin({
       className={`inline-block shrink-0 overflow-hidden ${anim} ${className}`}
       style={{ width: size, height: size, transformOrigin: "50% 90%" }}
     >
-      {/* Real PNG mascot art - intentionally a plain <img> (static /public asset). */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
+      <Image
         src={`${BASE}${pose.file}`}
-        alt={`Dobbin the horse ${pose.alt}`}
+        alt={bust ? "" : `Dobbin the horse ${pose.alt}`}
+        priority={priority}
+        loading={priority ? undefined : "eager"} // always on screen, and only a few KB
         width={size}
         height={size}
         draggable={false}
@@ -99,7 +102,7 @@ export const DOBBIN_BARKS: Record<"correct" | "incorrect" | "streak", string[]> 
     "Neigh… not quite.",
     "Whoa, close one!",
     "Hay, try again!",
-    "Net ganz. One more go!",
+    "Net ganz (not quite). One more go!",
     "*confused horse blink*",
   ],
   streak: [

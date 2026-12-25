@@ -24,12 +24,12 @@
       "vocab": ["fa-feld"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Zau", "meaning": "fence", "phonetic": "tsow", "vocab": ["fa-zau"], "needsReview": true },
+    { "type": "introduce", "word": "Fens", "meaning": "fence", "phonetic": "fenss", "vocab": ["fa-zau"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"fence\"?",
-      "options": ["Zau", "Feld", "Scheier", "Dier"],
-      "answer": "Zau",
+      "options": ["Fens", "Feld", "Scheier", "Dier"],
+      "answer": "Fens",
       "vocab": ["fa-zau"],
       "needsReview": true
     },
@@ -40,11 +40,11 @@
       "vocab": ["fa-scheier"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Gaarde", "meaning": "garden", "phonetic": "GAHR-deh", "vocab": ["fa-gaarde"], "needsReview": true },
+    { "type": "introduce", "word": "Gaarde", "meaning": "garden", "phonetic": "GAWR-deh", "vocab": ["fa-gaarde"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"garden\"",
-      "options": ["Gaarde", "Zau", "Feld", "Scheier"],
+      "options": ["Gaarde", "Fens", "Feld", "Scheier"],
       "answer": "Gaarde",
       "vocab": ["fa-gaarde"],
       "needsReview": true
@@ -63,7 +63,7 @@
       "pairs": [
         { "deitsh": "Scheier", "english": "barn" },
         { "deitsh": "Feld", "english": "field" },
-        { "deitsh": "Zau", "english": "fence" },
+        { "deitsh": "Fens", "english": "fence" },
         { "deitsh": "Gaarde", "english": "garden" }
       ],
       "vocab": ["fa-scheier", "fa-feld", "fa-zau", "fa-gaarde"],

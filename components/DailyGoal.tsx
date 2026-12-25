@@ -1,6 +1,6 @@
 "use client";
 
-import { ProgressState } from "@/lib/progress";
+import { ProgressState, xpToday } from "@/lib/progress";
 import { DAILY_GOAL_PRESETS } from "@/lib/xp";
 import type { ProgressActions } from "@/lib/useProgress";
 
@@ -9,15 +9,16 @@ import type { ProgressActions } from "@/lib/useProgress";
  * per week," not finishing fast (PRD 6.3).
  */
 export function DailyGoal({ state, actions }: { state: ProgressState; actions: ProgressActions }) {
-  const pct = Math.min(100, state.dailyGoalTarget > 0 ? (state.dailyXp / state.dailyGoalTarget) * 100 : 0);
-  const met = state.dailyXp >= state.dailyGoalTarget;
+  const earned = xpToday(state);
+  const pct = Math.min(100, state.dailyGoalTarget > 0 ? (earned / state.dailyGoalTarget) * 100 : 0);
+  const met = earned >= state.dailyGoalTarget;
 
   return (
     <div className="rounded-chunky border-4 border-wheat-500 bg-wheat-50 px-5 py-4 shadow-pop-sm">
       <div className="flex items-center justify-between">
-        <h3 className="font-display text-lg text-wood-800">Today&apos;s goal</h3>
+        <h2 className="font-display text-lg text-wood-800">Today&apos;s goal</h2>
         <span className="font-body text-sm font-semibold text-wood-600">
-          {state.dailyXp} / {state.dailyGoalTarget} XP {met && "🎉"}
+          {earned} / {state.dailyGoalTarget} XP {met && "🎉"}
         </span>
       </div>
 
@@ -30,6 +31,7 @@ export function DailyGoal({ state, actions }: { state: ProgressState; actions: P
           <button
             key={g.target}
             type="button"
+            aria-pressed={state.dailyGoalTarget === g.target}
             onClick={() => actions.setGoal(g.target)}
             className={`rounded-full border-2 px-3 py-1 font-body text-sm font-semibold transition ${
               state.dailyGoalTarget === g.target

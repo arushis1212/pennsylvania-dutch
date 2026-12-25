@@ -30,12 +30,12 @@ export function WordBank({
 
   return (
     <div className="flex flex-col gap-5">
-      <h2 className="font-display text-2xl text-wood-800">{exercise.prompt}</h2>
+      <h1 className="font-display text-2xl text-wood-800">{exercise.prompt}</h1>
 
       {/* Assembly line */}
       <div className="flex min-h-[4rem] flex-wrap items-center gap-2 rounded-chunky border-4 border-dashed border-wood-200 bg-cream px-3 py-3">
         {picked.length === 0 && (
-          <span className="px-2 font-body text-wood-400">Tap the words below…</span>
+          <span className="px-2 font-body text-wood-600">Tap the words below…</span>
         )}
         {picked.map((bankIdx, pos) => (
           <button
@@ -45,13 +45,11 @@ export function WordBank({
             onClick={() => setPicked((p) => p.filter((_, k) => k !== pos))}
             className="rounded-xl border-4 border-sky-500 bg-white px-4 py-2 font-body text-lg font-semibold text-wood-800 shadow-pop-sm"
           >
-            {exercise.bank[bankIdx]}
+            <span className="sr-only">Remove </span>
+            <span lang="pdc">{exercise.bank[bankIdx]}</span>
           </button>
         ))}
       </div>
-
-      {/* Underline showing slot count */}
-      <div className="h-1 w-full rounded bg-wood-100" />
 
       {/* Bank */}
       <div className="flex flex-wrap gap-2">
@@ -69,7 +67,7 @@ export function WordBank({
                   : "border-wood-200 bg-white text-wood-800 hover:border-sky-400 hover:bg-sky-50"
               }`}
             >
-              {tok}
+              <span lang="pdc">{tok}</span>
             </button>
           );
         })}

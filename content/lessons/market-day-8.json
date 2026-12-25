@@ -10,13 +10,13 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Wie viel macht sell zamme?\" asks the total, \"How much is that all together?\"",
+      "statement": "\"Wieviel macht sell zamme?\" asks the total, \"How much is that all together?\"",
       "answer": true,
-      "explanation": "Ya — zamme means \"together\"; you froge it to get the total Preis.",
+      "explanation": "Ya! Zamme means \"together\"; you froge it to get the total Breis.",
       "vocab": ["md-zamme", "nt-wieviel"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "genunk", "meaning": "enough", "phonetic": "geh-NOONK", "vocab": ["md-genunk"], "needsReview": true },
+    { "type": "introduce", "word": "genunk", "meaning": "enough", "phonetic": "geh-NUUNK", "vocab": ["md-genunk"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "You have bought all you need. You say you have:",
@@ -29,9 +29,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"viel\" means \"much\" or \"a lot,\" the same viel as in \"wie viel.\"",
-      "answer": true,
-      "explanation": "Ya — \"wie viel\" is literally \"how much\"; on its own, viel means \"much / a lot.\"",
+      "statement": "\"viel\" means \"enough.\"",
+      "answer": false,
+      "explanation": "Nee! viel is \"much\" or \"a lot,\" the same viel as in wieviel. Enough is genunk.",
       "vocab": ["md-viel", "nt-wieviel"],
       "needsReview": true
     },
@@ -46,8 +46,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the question: \"How much is that all together?\"",
-      "answer": ["Wie", "viel", "macht", "sell", "zamme"],
-      "bank": ["Wie", "viel", "macht", "sell", "zamme", "genunk"],
+      "answer": ["Wieviel", "macht", "sell", "zamme"],
+      "bank": ["Wieviel", "macht", "sell", "zamme", "genunk"],
       "vocab": ["nt-wieviel", "fh-sell", "md-zamme"],
       "needsReview": true
     },

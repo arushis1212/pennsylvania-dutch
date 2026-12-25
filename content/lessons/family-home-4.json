@@ -6,7 +6,7 @@
   "subtitle": "Aunt, cousin, and the plural \"children\"",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Aendi", "meaning": "aunt", "phonetic": "EN-dee", "vocab": ["fh-aendi"], "needsReview": true },
+    { "type": "introduce", "word": "Aendi", "meaning": "aunt", "phonetic": "AN-dee", "vocab": ["fh-aendi"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"aunt\"",
@@ -15,16 +15,16 @@
       "vocab": ["fh-aendi"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Vetter", "meaning": "cousin", "phonetic": "VET-ter", "vocab": ["fh-vetter"], "needsReview": true },
+    { "type": "introduce", "word": "Kossin", "meaning": "cousin", "phonetic": "KOSS-in", "vocab": ["fh-vetter"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"cousin\"?",
-      "options": ["Vetter", "Aendi", "Onkel", "Danki"],
-      "answer": "Vetter",
+      "options": ["Kossin", "Aendi", "Onkel", "Danki"],
+      "answer": "Kossin",
       "vocab": ["fh-vetter"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Kinner", "meaning": "children", "phonetic": "KIN-ner", "vocab": ["fh-kinner"], "needsReview": true },
+    { "type": "introduce", "word": "Kinner", "meaning": "children", "phonetic": "KIN-er", "vocab": ["fh-kinner"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
@@ -53,8 +53,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the phrase: \"my cousin\"",
-      "answer": ["mei", "Vetter"],
-      "bank": ["mei", "Vetter", "Aendi", "Onkel"],
+      "answer": ["mei", "Kossin"],
+      "bank": ["mei", "Kossin", "Aendi", "Onkel"],
       "vocab": ["fh-mei", "fh-vetter"],
       "needsReview": true
     },
@@ -63,7 +63,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "Aendi", "english": "aunt" },
-        { "deitsh": "Vetter", "english": "cousin" },
+        { "deitsh": "Kossin", "english": "cousin" },
         { "deitsh": "Kinner", "english": "children" },
         { "deitsh": "Kind", "english": "child" }
       ],

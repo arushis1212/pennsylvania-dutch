@@ -6,13 +6,13 @@
   "subtitle": "Telling what happened: built, worked, helped",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "gebaut", "meaning": "built", "phonetic": "geh-BAUT", "vocab": ["br-gebaut"], "needsReview": true },
+    { "type": "introduce", "word": "gebaut", "meaning": "built", "phonetic": "geh-BOWT", "vocab": ["br-gebaut"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Mir hen die Scheier gebaut\" means \"We built the barn.\"",
-      "answer": true,
-      "explanation": "Ya — to say the past, use hen (have) + a form like gebaut (built): mir hen ... gebaut = we built. (baue → gebaut)",
+      "statement": "\"Mir hen die Scheier gebaut\" means \"We will build the barn.\"",
+      "answer": false,
+      "explanation": "Nee! hen + gebaut is the past: \"We built the barn.\"",
       "vocab": ["br-gebaut", "fa-hawwe", "fa-scheier"],
       "needsReview": true
     },
@@ -33,13 +33,13 @@
       "vocab": ["br-gschafft", "fa-hawwe"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "gholfe", "meaning": "helped", "phonetic": "g'HOL-feh", "vocab": ["br-gholfe"], "needsReview": true },
+    { "type": "introduce", "word": "gholfe", "meaning": "helped", "phonetic": "G'HOL-feh", "vocab": ["br-gholfe"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
       "statement": "\"Alli Nochbere hen gholfe\" means \"All the neighbors helped.\"",
       "answer": true,
-      "explanation": "Ya — helfe (to help) → gholfe (helped): hen gholfe = helped.",
+      "explanation": "Ya! Helfe (to help) → gholfe (helped): hen gholfe = helped.",
       "vocab": ["br-gholfe", "fc-nochber", "fa-hawwe"],
       "needsReview": true
     },

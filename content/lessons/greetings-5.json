@@ -25,7 +25,7 @@
       "type": "introduce",
       "word": "Ich heess",
       "meaning": "My name is (I am called)",
-      "phonetic": "ikh hayss",
+      "phonetic": "ikh HAYSS",
       "vocab": ["ich-heess"],
       "needsReview": true
     },
@@ -49,14 +49,14 @@
       "type": "introduce",
       "word": "Es freet mich",
       "meaning": "Pleased to meet you",
-      "phonetic": "es FRAYT mikh",
+      "phonetic": "ess FRAYT mikh",
       "vocab": ["es-freet-mich"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Select \"Pleased to meet you\"",
-      "options": ["Es freet mich", "Es dutt mer leed", "Gut, danki", "Ade"],
+      "options": ["Es freet mich", "Es dutt mer leed", "Gut, danki", "Mach's gut"],
       "answer": "Es freet mich",
       "vocab": ["es-freet-mich"],
       "needsReview": true
@@ -73,14 +73,14 @@
       "type": "introduce",
       "word": "Bis schpeeder",
       "meaning": "See you later",
-      "phonetic": "bis SHPAY-der",
+      "phonetic": "biss SHPAY-der",
       "vocab": ["bis-schpeeder"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "Which means \"See you later\"?",
-      "options": ["Bis schpeeder", "Es freet mich", "Wilkumm", "Nee"],
+      "options": ["Bis schpeeder", "Es freet mich", "Willkumm", "Nee"],
       "answer": "Bis schpeeder",
       "vocab": ["bis-schpeeder"],
       "needsReview": true

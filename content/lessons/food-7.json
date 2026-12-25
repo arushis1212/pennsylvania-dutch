@@ -6,7 +6,7 @@
   "subtitle": "Plate, fork, knife, spoon",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Deller", "meaning": "plate", "phonetic": "DEL-ler", "vocab": ["fd-deller"], "needsReview": true },
+    { "type": "introduce", "word": "Deller", "meaning": "plate", "phonetic": "DEL-er", "vocab": ["fd-deller"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"plate\"",
@@ -15,16 +15,16 @@
       "vocab": ["fd-deller"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Gawwel", "meaning": "fork", "phonetic": "GAH-wel", "vocab": ["fd-gawwel"], "needsReview": true },
+    { "type": "introduce", "word": "Gawwel", "meaning": "fork", "phonetic": "GAH-vel", "vocab": ["fd-gawwel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"fork\"",
-      "options": ["Gawwel", "Deller", "Boi", "Kees"],
+      "options": ["Gawwel", "Deller", "Boi", "Kaes"],
       "answer": "Gawwel",
       "vocab": ["fd-gawwel"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Messer", "meaning": "knife", "phonetic": "MES-ser", "vocab": ["fd-messer"], "needsReview": true },
+    { "type": "introduce", "word": "Messer", "meaning": "knife", "phonetic": "MESS-er", "vocab": ["fd-messer"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"knife\"?",
@@ -33,7 +33,7 @@
       "vocab": ["fd-messer"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Leffel", "meaning": "spoon", "phonetic": "LEF-fel", "vocab": ["fd-leffel"], "needsReview": true },
+    { "type": "introduce", "word": "Leffel", "meaning": "spoon", "phonetic": "LEF-el", "vocab": ["fd-leffel"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which utensil do you eat Supp with?",
@@ -45,9 +45,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "A Gawwel is a fork and a Leffel is a spoon.",
-      "answer": true,
-      "explanation": "Ya — Gawwel (fork), Leffel (spoon), Messer (knife), all on the Deller (plate).",
+      "statement": "A Gawwel is a spoon and a Leffel is a fork.",
+      "answer": false,
+      "explanation": "Nee! Gawwel is fork, Leffel is spoon, and Messer is knife.",
       "vocab": ["fd-gawwel", "fd-leffel"],
       "needsReview": true
     },

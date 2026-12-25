@@ -33,7 +33,7 @@
       "vocab": ["fh-bett"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Fenschder", "meaning": "window", "phonetic": "FEN-shter", "vocab": ["fh-fenschder"], "needsReview": true },
+    { "type": "introduce", "word": "Fenschder", "meaning": "window", "phonetic": "FENSH-der", "vocab": ["fh-fenschder"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"window\"",
@@ -43,13 +43,13 @@
       "needsReview": true
     },
     { "type": "introduce", "word": "sell", "meaning": "that", "phonetic": "sell", "vocab": ["fh-sell"], "needsReview": true },
-    { "type": "introduce", "word": "was", "meaning": "what", "phonetic": "vahs", "vocab": ["fh-was"], "needsReview": true },
+    { "type": "introduce", "word": "was", "meaning": "what", "phonetic": "vahss", "vocab": ["fh-was"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Was is sell?\" means \"What is that?\"",
-      "answer": true,
-      "explanation": "Ya! \"was\" is \"what\" and \"sell\" is \"that.\"",
+      "statement": "\"Was is sell?\" means \"Where is that?\"",
+      "answer": false,
+      "explanation": "Nee! \"Was\" is \"what\" and \"sell\" is \"that\": \"What is that?\"",
       "vocab": ["fh-was", "fh-sell"],
       "needsReview": true
     },

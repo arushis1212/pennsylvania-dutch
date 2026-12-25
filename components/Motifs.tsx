@@ -278,15 +278,3 @@ export function QuiltBand({ className = "" }: { className?: string }) {
     </div>
   );
 }
-
-/** A single decorative quilt patch (flying-geese / star square). */
-export function QuiltPatch({ size = 40, className = "" }: { size?: number; className?: string }) {
-  return (
-    <svg viewBox="0 0 40 40" width={size} height={size} className={className} aria-hidden="true">
-      <rect width="40" height="40" fill={CREAM} />
-      <path d="M20 4 L28 20 L20 36 L12 20 z" fill={BARN} />
-      <path d="M4 20 L20 12 L36 20 L20 28 z" fill={SKY} opacity="0.85" />
-      <circle cx="20" cy="20" r="4" fill={WHEAT} />
-    </svg>
-  );
-}

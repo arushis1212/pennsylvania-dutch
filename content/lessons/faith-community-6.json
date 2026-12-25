@@ -10,18 +10,18 @@
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"friendly\"",
-      "options": ["freindlich", "gut", "groß", "kalt"],
+      "options": ["freindlich", "gut", "gross", "kalt"],
       "answer": "freindlich",
       "vocab": ["fc-freindlich"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "dankbaar", "meaning": "thankful", "phonetic": "DAHNK-bahr", "vocab": ["fc-dankbaar"], "needsReview": true },
+    { "type": "introduce", "word": "dankbaar", "meaning": "thankful", "phonetic": "DAHNK-bawr", "vocab": ["fc-dankbaar"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
       "statement": "When you are dankbaar, you say \"Danki.\"",
       "answer": true,
-      "explanation": "Ya — dankbaar (thankful) is the feeling behind \"Danki\" (thank you).",
+      "explanation": "Ya! Dankbaar (thankful) is the feeling behind \"Danki\" (thank you).",
       "vocab": ["fc-dankbaar", "danki"],
       "needsReview": true
     },
@@ -34,12 +34,12 @@
       "vocab": ["fc-froh"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "unser", "meaning": "our", "phonetic": "OON-ser", "vocab": ["fc-unser"], "needsReview": true },
+    { "type": "introduce", "word": "unser", "meaning": "our", "phonetic": "UUN-ser", "vocab": ["fc-unser"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "\"unser Gmee\" means:",
-      "options": ["our community", "my community", "the community", "your community"],
-      "answer": "our community",
+      "options": ["our church community", "my church community", "the church community", "your church community"],
+      "answer": "our church community",
       "vocab": ["fc-unser", "fc-gmee"],
       "needsReview": true
     },

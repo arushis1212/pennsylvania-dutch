@@ -15,7 +15,7 @@
       "vocab": ["fh-helfe"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Arwet", "meaning": "work", "phonetic": "AR-vet", "vocab": ["fh-arwet"], "needsReview": true },
+    { "type": "introduce", "word": "Arwet", "meaning": "work", "phonetic": "AHR-vet", "vocab": ["fh-arwet"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"work\"?",

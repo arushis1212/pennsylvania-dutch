@@ -6,16 +6,16 @@
   "subtitle": "Asking, something, more, bargaining",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "froge", "meaning": "to ask", "phonetic": "FROH-geh", "vocab": ["md-froge"], "needsReview": true },
+    { "type": "introduce", "word": "froge", "meaning": "to ask", "phonetic": "FROH-gheh", "vocab": ["md-froge"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "To learn the Preis, you froge:",
-      "options": ["Wie viel koscht sell?", "Guder Mariye", "Es regert", "Ich bin hungrich"],
-      "answer": "Wie viel koscht sell?",
+      "prompt": "To learn the Breis, you froge:",
+      "options": ["Wieviel koscht sell?", "Guder Mariye", "Es reggert", "Ich bin hungrich"],
+      "answer": "Wieviel koscht sell?",
       "vocab": ["md-froge", "md-koschte"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "eppes", "meaning": "something", "phonetic": "EP-pes", "vocab": ["md-eppes"], "needsReview": true },
+    { "type": "introduce", "word": "eppes", "meaning": "something", "phonetic": "EP-ess", "vocab": ["md-eppes"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"something\"?",
@@ -30,7 +30,7 @@
       "prompt": "True or False?",
       "statement": "The seller asks \"Noch eppes?\" to mean \"Anything else?\"",
       "answer": true,
-      "explanation": "Ya — \"Noch eppes?\" (more something?) is how you ask \"Anything else?\"",
+      "explanation": "Ya! \"Noch eppes?\" (more something?) is how you ask \"Anything else?\"",
       "vocab": ["md-noch", "md-eppes"],
       "needsReview": true
     },
@@ -38,9 +38,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "If the Preis is too deier, you might handle for a better one.",
+      "statement": "If the Breis is too deier, you might handle for a better one.",
       "answer": true,
-      "explanation": "Ya — to handle is to bargain, hoping the deier (expensive) price gets billicher (cheaper).",
+      "explanation": "Ya! To handle is to bargain, hoping the deier (expensive) price gets billicher (cheaper).",
       "vocab": ["md-handle", "md-deier", "md-billich"],
       "needsReview": true
     },

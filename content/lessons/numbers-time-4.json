@@ -6,16 +6,16 @@
   "subtitle": "Twenty, thirty, a hundred",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "zwansich", "meaning": "twenty", "phonetic": "TSVAHN-tsich", "vocab": ["nt-zwansich"], "needsReview": true },
+    { "type": "introduce", "word": "zwansich", "meaning": "twenty", "phonetic": "TSVAHN-sikh", "vocab": ["nt-zwansich"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"twenty\"",
-      "options": ["zwansich", "zwelf", "zeh", "zwee"],
+      "options": ["zwansich", "zwelf", "zehe", "zwee"],
       "answer": "zwansich",
       "vocab": ["nt-zwansich"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "dreissich", "meaning": "thirty", "phonetic": "DRY-sich", "vocab": ["nt-dreissich"], "needsReview": true },
+    { "type": "introduce", "word": "dreissich", "meaning": "thirty", "phonetic": "DRY-sikh", "vocab": ["nt-dreissich"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"thirty\"?",
@@ -29,15 +29,15 @@
       "prompt": "True or False?",
       "statement": "The tens often end in -zich: zwansich (20), dreissich (30).",
       "answer": true,
-      "explanation": "Ya — watch the endings: -zeh marks the teens (dreizeh = 13), -zich marks the tens (dreissich = 30).",
+      "explanation": "Ya! Watch the endings: -zeh marks the teens (dreizeh = 13), -zich marks the tens (dreissich = 30).",
       "vocab": ["nt-zwansich", "nt-dreissich", "nt-dreizeh"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "hunnert", "meaning": "hundred", "phonetic": "HUN-nert", "vocab": ["nt-hunnert"], "needsReview": true },
+    { "type": "introduce", "word": "hunnert", "meaning": "hundred", "phonetic": "HUUN-ert", "vocab": ["nt-hunnert"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which is the largest number?",
-      "options": ["hunnert", "dreissich", "zwansich", "zeh"],
+      "options": ["hunnert", "dreissich", "zwansich", "zehe"],
       "answer": "hunnert",
       "vocab": ["nt-hunnert", "nt-dreissich", "nt-zwansich", "nt-zeh"],
       "needsReview": true
@@ -54,7 +54,7 @@
       "prompt": "True or False?",
       "statement": "\"hunnert\" means \"twenty.\"",
       "answer": false,
-      "explanation": "Nee — hunnert is a hundred (100). Twenty is zwansich.",
+      "explanation": "Nee! Hunnert is a hundred (100). Twenty is zwansich.",
       "vocab": ["nt-hunnert", "nt-zwansich"],
       "needsReview": true
     },

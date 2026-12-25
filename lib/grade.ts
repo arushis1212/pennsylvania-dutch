@@ -8,7 +8,23 @@
  */
 
 import type { Exercise } from "./types";
-import { checkText, checkTokens } from "./answerCheck";
+import { checkTokens, judgeText, normalize, type TextVerdict } from "./answerCheck";
+import { VOCAB } from "./content";
+
+/** Everything we teach, in both languages - used to tell a typo from a different word. */
+const KNOWN_WORDS: ReadonlySet<string> = new Set(
+  VOCAB.flatMap((v) => {
+    const forms = [v.deitsh, v.plural ?? "", v.english].map(normalize);
+    const words = forms.flatMap((f) => f.split(" "));
+    const englishPlurals = normalize(v.english).split(" ").map((w) => `${w}s`);
+    return [...forms, ...words, ...englishPlurals].filter(Boolean);
+  }),
+);
+
+/** Judge a typed answer: exact, close (a small spelling slip) or wrong. */
+export function judgeTyped(value: string, answer: string, accepted?: string[]): TextVerdict {
+  return judgeText(value, answer, accepted, KNOWN_WORDS);
+}
 
 /** A learner's in-progress answer: a string (choice/typed) or ordered tokens. */
 export type AnswerValue = string | string[];
@@ -37,7 +53,7 @@ export function gradeExercise(exercise: Exercise, value: AnswerValue | null): bo
     case "translate":
       return (
         typeof value === "string" &&
-        checkText(value, exercise.answer, exercise.acceptedAnswers)
+        judgeTyped(value, exercise.answer, exercise.acceptedAnswers) !== "wrong"
       );
     case "word_bank":
       return Array.isArray(value) && checkTokens(value, exercise.answer);

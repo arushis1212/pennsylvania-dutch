@@ -6,7 +6,7 @@
   "subtitle": "Hour, minute, and half",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Schtunn", "meaning": "hour", "phonetic": "shtoon", "vocab": ["nt-schtunn"], "needsReview": true },
+    { "type": "introduce", "word": "Schtunn", "meaning": "hour", "phonetic": "shtuun", "vocab": ["nt-schtunn"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"hour\"",
@@ -15,7 +15,7 @@
       "vocab": ["nt-schtunn"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Minutt", "meaning": "minute", "phonetic": "mih-NOOT", "vocab": ["nt-minutt"], "needsReview": true },
+    { "type": "introduce", "word": "Minutt", "meaning": "minute", "phonetic": "mi-NUUT", "vocab": ["nt-minutt"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"minute\"?",
@@ -36,9 +36,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"en halb Schtunn\" (a half hour) is dreissich (thirty) Minutt.",
+      "statement": "\"en halwi Schtunn\" (a half hour) is dreissich (thirty) Minudde.",
       "answer": true,
-      "explanation": "Ya! A half hour (halb Schtunn) is 30 (dreissich) minutes (Minutt).",
+      "explanation": "Ya! A half hour (halwi Schtunn) is 30 (dreissich) minutes (Minudde, the plural of Minutt).",
       "vocab": ["nt-halb", "nt-schtunn", "nt-dreissich", "nt-minutt"],
       "needsReview": true
     },
@@ -47,13 +47,13 @@
       "prompt": "True or False?",
       "statement": "A \"Schtunn\" is shorter than a \"Minutt.\"",
       "answer": false,
-      "explanation": "Nee — a Schtunn (hour) is much longer; it holds sixty Minutt.",
+      "explanation": "Nee! A Schtunn (hour) is much longer; it lasts sixty Minudde.",
       "vocab": ["nt-schtunn", "nt-minutt"],
       "needsReview": true
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"en halb Schtunn\"",
+      "prompt": "Translate to English: \"en halwi Schtunn\"",
       "answer": "a half hour",
       "acceptedAnswers": ["half an hour", "half hour"],
       "vocab": ["nt-halb", "nt-schtunn"],

@@ -6,7 +6,7 @@
   "subtitle": "Mother, father, brother, sister",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Mudder", "meaning": "mother", "phonetic": "MUD-der", "vocab": ["fh-mudder"], "needsReview": true },
+    { "type": "introduce", "word": "Mudder", "meaning": "mother", "phonetic": "MUUD-er", "vocab": ["fh-mudder"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"mother\"",
@@ -15,11 +15,11 @@
       "vocab": ["fh-mudder"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Vadder", "meaning": "father", "phonetic": "FAH-der", "vocab": ["fh-vadder"], "needsReview": true },
+    { "type": "introduce", "word": "Vadder", "meaning": "father", "phonetic": "FAHD-er", "vocab": ["fh-vadder"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"father\"",
-      "options": ["Vadder", "Mudder", "Ade", "Ya"],
+      "options": ["Vadder", "Mudder", "Mach's gut", "Ya"],
       "answer": "Vadder",
       "vocab": ["fh-vadder"],
       "needsReview": true

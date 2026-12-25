@@ -6,12 +6,12 @@
   "subtitle": "To feed, to milk, to ride, to work",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "fiddere", "meaning": "to feed", "phonetic": "FID-der-eh", "vocab": ["fa-fiddere"], "needsReview": true },
+    { "type": "introduce", "word": "fiedre", "meaning": "to feed", "phonetic": "FEE-dreh", "vocab": ["fa-fiddere"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to feed\"",
-      "options": ["fiddere", "koche", "wesche", "helfe"],
-      "answer": "fiddere",
+      "options": ["fiedre", "koche", "wesche", "helfe"],
+      "answer": "fiedre",
       "vocab": ["fa-fiddere"],
       "needsReview": true
     },
@@ -19,25 +19,25 @@
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"to milk\"?",
-      "options": ["melke", "fiddere", "butze", "koche"],
+      "options": ["melke", "fiedre", "butze", "koche"],
       "answer": "melke",
       "vocab": ["fa-melke"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "reide", "meaning": "to ride", "phonetic": "RYE-deh", "vocab": ["fa-reide"], "needsReview": true },
+    { "type": "introduce", "word": "reide", "meaning": "to ride", "phonetic": "RY-deh", "vocab": ["fa-reide"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to ride\"",
-      "options": ["reide", "melke", "fiddere", "helfe"],
+      "options": ["reide", "melke", "fiedre", "helfe"],
       "answer": "reide",
       "vocab": ["fa-reide"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "schaffe", "meaning": "to work", "phonetic": "SHAHF-feh", "vocab": ["fa-schaffe"], "needsReview": true },
+    { "type": "introduce", "word": "schaffe", "meaning": "to work", "phonetic": "SHAHF-eh", "vocab": ["fa-schaffe"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"to work\"?",
-      "options": ["schaffe", "reide", "melke", "fiddere"],
+      "options": ["schaffe", "reide", "melke", "fiedre"],
       "answer": "schaffe",
       "vocab": ["fa-schaffe"],
       "needsReview": true
@@ -45,9 +45,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"melke\" is what you do to a Kuh to get milk.",
-      "answer": true,
-      "explanation": "Ya — melke (to milk) the Kuh every Mariye and Owed.",
+      "statement": "\"melke\" means \"to feed.\"",
+      "answer": false,
+      "explanation": "Nee! melke is \"to milk.\" To feed the animals is fiedre.",
       "vocab": ["fa-melke", "fa-kuh"],
       "needsReview": true
     },
@@ -63,7 +63,7 @@
       "type": "matching",
       "prompt": "Match each word to its meaning",
       "pairs": [
-        { "deitsh": "fiddere", "english": "to feed" },
+        { "deitsh": "fiedre", "english": "to feed" },
         { "deitsh": "melke", "english": "to milk" },
         { "deitsh": "reide", "english": "to ride" },
         { "deitsh": "schaffe", "english": "to work" }

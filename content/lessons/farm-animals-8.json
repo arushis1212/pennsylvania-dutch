@@ -3,16 +3,16 @@
   "lesson_id": "farm-animals-8",
   "title": "Talking About Animals",
   "subUnit": "Farm Life & Chores",
-  "subtitle": "To have, \"the\", big and small — building sentences",
+  "subtitle": "To have, \"the\", big and small, building sentences",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "hawwe", "meaning": "to have", "phonetic": "HAH-weh", "vocab": ["fa-hawwe"], "needsReview": true },
+    { "type": "introduce", "word": "hawwe", "meaning": "to have", "phonetic": "HAH-veh", "vocab": ["fa-hawwe"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
       "statement": "\"Ich hab\" means \"I have.\"",
       "answer": true,
-      "explanation": "Ya — hawwe is \"to have\": Ich hab (I have).",
+      "explanation": "Ya! Hawwe is \"to have\": Ich hab (I have).",
       "vocab": ["fa-hawwe"],
       "needsReview": true
     },
@@ -24,12 +24,12 @@
       "vocab": ["fa-der", "fa-gaul"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "groß", "meaning": "big", "phonetic": "grohss", "vocab": ["fa-gross"], "needsReview": true },
+    { "type": "introduce", "word": "gross", "meaning": "big", "phonetic": "grohss", "vocab": ["fa-gross"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"big\"",
-      "options": ["groß", "Waage", "Hoi", "Feld"],
-      "answer": "groß",
+      "options": ["gross", "Waage", "Hoi", "Feld"],
+      "answer": "gross",
       "vocab": ["fa-gross"],
       "needsReview": true
     },
@@ -37,7 +37,7 @@
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"small\"?",
-      "options": ["glee", "groß", "Silo", "Katz"],
+      "options": ["glee", "gross", "Silo", "Katz"],
       "answer": "glee",
       "vocab": ["fa-glee"],
       "needsReview": true
@@ -45,17 +45,17 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "A Gaul is groß and a Katz is glee.",
-      "answer": true,
-      "explanation": "Ya — a horse is big (groß) and a cat is small (glee).",
+      "statement": "A Katz is gross and a Gaul is glee.",
+      "answer": false,
+      "explanation": "Nee! It's the other way around: a horse is big (gross) and a cat is small (glee).",
       "vocab": ["fa-gaul", "fa-gross", "fa-katz", "fa-glee"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the sentence: \"The horse is big.\"",
-      "answer": ["Der", "Gaul", "is", "groß"],
-      "bank": ["Der", "Gaul", "is", "groß", "glee", "Kuh"],
+      "answer": ["Der", "Gaul", "is", "gross"],
+      "bank": ["Der", "Gaul", "is", "gross", "glee", "Kuh"],
       "vocab": ["fa-der", "fa-gaul", "fa-gross"],
       "needsReview": true
     },
@@ -63,7 +63,7 @@
       "type": "word_bank",
       "prompt": "Build the sentence: \"I have a horse.\"",
       "answer": ["Ich", "hab", "en", "Gaul"],
-      "bank": ["Ich", "hab", "en", "Gaul", "groß", "Kuh"],
+      "bank": ["Ich", "hab", "en", "Gaul", "gross", "Kuh"],
       "vocab": ["fa-hawwe", "fa-gaul"],
       "needsReview": true
     },
@@ -72,8 +72,8 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "hawwe", "english": "to have" },
-        { "deitsh": "der", "english": "the" },
-        { "deitsh": "groß", "english": "big" },
+        { "deitsh": "der", "english": "the (masculine)" },
+        { "deitsh": "gross", "english": "big" },
         { "deitsh": "glee", "english": "small" }
       ],
       "vocab": ["fa-hawwe", "fa-der", "fa-gross", "fa-glee"],

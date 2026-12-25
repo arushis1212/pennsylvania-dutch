@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildReviewSession, hexSegmentsFor, MAX_HEX_SEGMENTS, MIN_HEX_SEGMENTS } from "../review";
+import { buildReviewSession } from "../review";
 import type { VocabEntry } from "../types";
 
 const vocab: VocabEntry[] = [
@@ -32,9 +32,9 @@ describe("review session builder", () => {
     expect(qs).toHaveLength(1);
   });
 
-  it("clamps hex segments to a sensible range", () => {
-    expect(hexSegmentsFor(1)).toBe(MIN_HEX_SEGMENTS);
-    expect(hexSegmentsFor(4)).toBe(4);
-    expect(hexSegmentsFor(99)).toBe(MAX_HEX_SEGMENTS);
+  it("never repeats a meaning when two words share one", () => {
+    const twins = [...vocab.slice(0, 3), { id: "d2", deitsh: "Dank", english: "Thank you", phonetic: "dahnk" }];
+    const [q] = buildReviewSession(["hallo"], twins, () => 0.3);
+    expect(new Set(q.options).size).toBe(q.options.length);
   });
 });

@@ -6,7 +6,7 @@
   "subtitle": "Day, week, and the start of the week",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "Daag", "meaning": "day", "phonetic": "dahg", "vocab": ["nt-daag"], "needsReview": true },
+    { "type": "introduce", "word": "Daag", "meaning": "day", "phonetic": "dawk", "vocab": ["nt-daag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"day\"",
@@ -19,13 +19,13 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "A Woch (week) has siwwe (seven) Daag.",
-      "answer": true,
-      "explanation": "Ya! One week (Woch) is seven (siwwe) days (Daag).",
+      "statement": "A Woch (week) has zehe (ten) Daag.",
+      "answer": false,
+      "explanation": "Nee! One week (Woch) is seven (siwwe) days (Daag).",
       "vocab": ["nt-woch", "nt-siwwe", "nt-daag"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Sunndaag", "meaning": "Sunday", "phonetic": "SOON-dahg", "vocab": ["nt-sunndaag"], "needsReview": true },
+    { "type": "introduce", "word": "Sunndaag", "meaning": "Sunday", "phonetic": "SUUN-dawk", "vocab": ["nt-sunndaag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"Sunday\"?",
@@ -34,7 +34,7 @@
       "vocab": ["nt-sunndaag"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Muundaag", "meaning": "Monday", "phonetic": "MOON-dahg", "vocab": ["nt-muundaag"], "needsReview": true },
+    { "type": "introduce", "word": "Muundaag", "meaning": "Monday", "phonetic": "MOON-dawk", "vocab": ["nt-muundaag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"Monday\"",
@@ -43,7 +43,7 @@
       "vocab": ["nt-muundaag"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Dinschdaag", "meaning": "Tuesday", "phonetic": "DINS-dahg", "vocab": ["nt-dinschdaag"], "needsReview": true },
+    { "type": "introduce", "word": "Dinschdaag", "meaning": "Tuesday", "phonetic": "DINSH-dawk", "vocab": ["nt-dinschdaag"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which day comes right after Muundaag?",

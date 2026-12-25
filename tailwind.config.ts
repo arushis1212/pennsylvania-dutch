@@ -72,8 +72,8 @@ const config: Config = {
       },
       fontFamily: {
         // Friendly rounded chunky display for headers; clean sans for body.
-        display: ["var(--font-display)", "ui-rounded", "Georgia", "serif"],
-        body: ["var(--font-body)", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["var(--font-display)"],
+        body: ["var(--font-body)"],
       },
       borderRadius: {
         chunky: "1.25rem",

@@ -3,11 +3,9 @@
 @tailwind utilities;
 
 :root {
-  /* Friendly rounded display + clean rounded sans. Loaded via <link> in
-     layout.tsx; these stacks degrade gracefully to system rounded fonts
-     offline (no build-time font fetching). */
-  --font-display: "Baloo 2", ui-rounded, "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Nunito", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  /* Self-hosted by next/font (see layout.tsx), with rounded system fallbacks. */
+  --font-display: var(--font-baloo), ui-rounded, "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --font-body: var(--font-nunito), ui-sans-serif, system-ui, "Segoe UI", sans-serif;
 }
 
 @layer base {
@@ -34,6 +32,29 @@
   h3,
   .font-display {
     font-family: var(--font-display);
+    font-weight: 600;
     letter-spacing: 0.01em;
+  }
+
+  /* Containers that only receive focus from code need no ring. */
+  [tabindex="-1"]:focus-visible {
+    outline: none;
+  }
+
+  :focus-visible:not([tabindex="-1"]) {
+    outline: 3px solid #245f95; /* sky-700 */
+    outline-offset: 2px;
+  }
+}
+
+/* Dobbin holds still for anyone who asks for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

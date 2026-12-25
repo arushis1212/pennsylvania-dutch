@@ -1,8 +1,16 @@
 "use client";
 
+import { useCallback } from "react";
 import type { TrueFalseExercise } from "@/lib/types";
+import { useNumberKeys } from "@/lib/useNumberKeys";
+import { answerCard, answerState } from "@/components/ui";
 
-/** True/False grammar check - a short statement, judged True or False. */
+const CHOICES = [
+  { deitsch: "Waahr", english: "True", value: "true" },
+  { deitsch: "Falsch", english: "False", value: "false" },
+] as const;
+
+/** A short statement, judged True or False. */
 export function TrueFalse({
   exercise,
   value,
@@ -14,41 +22,29 @@ export function TrueFalse({
   onChange: (v: string) => void;
   checked: boolean;
 }) {
-  const options: { label: string; val: string }[] = [
-    { label: "Waahr (True)", val: "true" },
-    { label: "Falsch (False)", val: "false" },
-  ];
+  const pick = useCallback((i: number) => onChange(CHOICES[i].value), [onChange]);
+  useNumberKeys(CHOICES.length, pick, !checked);
 
   return (
     <div className="flex flex-col gap-5">
-      <h2 className="font-display text-2xl text-wood-800">{exercise.prompt}</h2>
-
-      <div className="rounded-chunky border-4 border-wood-200 bg-white px-6 py-6 text-center shadow-pop-sm">
-        <p className="font-display text-2xl text-wood-800">{exercise.statement}</p>
-      </div>
-
+      <h1 className="font-display text-2xl text-wood-800">{exercise.prompt}</h1>
+      <p className="rounded-chunky border-4 border-wood-200 bg-white px-6 py-6 text-center font-display text-2xl text-wood-800 shadow-pop-sm">
+        {exercise.statement}
+      </p>
       <div className="grid grid-cols-2 gap-3">
-        {options.map((o) => {
-          const selected = value === o.val;
-          const isAnswer = o.val === String(exercise.answer);
-          let tone = "border-wood-200 bg-white hover:border-sky-400 hover:bg-sky-50";
-          if (checked && selected && isAnswer) tone = "border-wheat-500 bg-wheat-100";
-          else if (checked && selected && !isAnswer) tone = "border-barn-500 bg-barn-100";
-          else if (checked && isAnswer) tone = "border-wheat-500 bg-wheat-50";
-          else if (selected) tone = "border-sky-500 bg-sky-100";
-
-          return (
-            <button
-              key={o.val}
-              type="button"
-              disabled={checked}
-              onClick={() => onChange(o.val)}
-              className={`rounded-chunky border-4 px-5 py-5 text-center font-display text-xl text-wood-800 shadow-pop-sm transition active:translate-y-0.5 ${tone}`}
-            >
-              {o.label}
-            </button>
-          );
-        })}
+        {CHOICES.map((c) => (
+          <button
+            key={c.value}
+            type="button"
+            disabled={checked}
+            aria-pressed={value === c.value}
+            onClick={() => onChange(c.value)}
+            className={answerCard(answerState(value === c.value, c.value === String(exercise.answer), checked), "text-center")}
+          >
+            <span lang="pdc" className="font-display text-xl">{c.deitsch}</span>
+            <span className="block text-sm font-normal text-wood-600">{c.english}</span>
+          </button>
+        ))}
       </div>
     </div>
   );

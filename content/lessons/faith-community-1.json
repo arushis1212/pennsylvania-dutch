@@ -3,7 +3,7 @@
   "lesson_id": "faith-community-1",
   "title": "Neighbors and Folks",
   "subUnit": "Neighbors & Folks",
-  "subtitle": "Neighbor, friend, people, community",
+  "subtitle": "Neighbor, friend, people, church community",
   "reviewStatus": "pending",
   "exercises": [
     { "type": "introduce", "word": "Nochber", "meaning": "neighbor", "phonetic": "NOKH-ber", "vocab": ["fc-nochber"], "needsReview": true },
@@ -40,11 +40,11 @@
       "vocab": ["fc-nochber"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Gmee", "meaning": "community", "phonetic": "g'MAY", "vocab": ["fc-gmee"], "needsReview": true },
+    { "type": "introduce", "word": "Gmee", "meaning": "church community", "phonetic": "g'MAY", "vocab": ["fc-gmee"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "Which word means \"community\"?",
-      "options": ["Gmee", "Leit", "Haus", "Maarik"],
+      "prompt": "Which word means \"church community\"?",
+      "options": ["Gmee", "Leit", "Haus", "Marick"],
       "answer": "Gmee",
       "vocab": ["fc-gmee"],
       "needsReview": true
@@ -52,9 +52,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Leit\" means \"people\" or \"folks.\"",
-      "answer": true,
-      "explanation": "Ya — the Leit (folks) of a Gmee (community) are its neighbors and friends.",
+      "statement": "\"Leit\" means \"guest.\"",
+      "answer": false,
+      "explanation": "Nee! Leit means \"people\" or \"folks.\"",
       "vocab": ["fc-leit", "fc-gmee"],
       "needsReview": true
     },
@@ -65,7 +65,7 @@
         { "deitsh": "Nochber", "english": "neighbor" },
         { "deitsh": "Freind", "english": "friend" },
         { "deitsh": "Leit", "english": "people" },
-        { "deitsh": "Gmee", "english": "community" }
+        { "deitsh": "Gmee", "english": "church community" }
       ],
       "vocab": ["fc-nochber", "fc-freind", "fc-leit", "fc-gmee"],
       "needsReview": true

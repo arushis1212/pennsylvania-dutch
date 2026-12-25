@@ -6,7 +6,7 @@
   "subtitle": "Healthy, be well, peace, blessing",
   "reviewStatus": "pending",
   "exercises": [
-    { "type": "introduce", "word": "gsund", "meaning": "healthy", "phonetic": "g'SOONT", "vocab": ["fc-gsund"], "needsReview": true },
+    { "type": "introduce", "word": "gsund", "meaning": "healthy", "phonetic": "g'SUUNT", "vocab": ["fc-gsund"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"healthy\"",
@@ -15,13 +15,13 @@
       "vocab": ["fc-gsund"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Sei gsund", "meaning": "be well", "phonetic": "sy g'SOONT", "vocab": ["fc-sei-gsund"], "needsReview": true },
+    { "type": "introduce", "word": "Sei gsund", "meaning": "be well", "phonetic": "sy g'SUUNT", "vocab": ["fc-sei-gsund"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
       "statement": "\"Sei gsund\" is a kind way to say \"be well\" when parting.",
       "answer": true,
-      "explanation": "Ya — Sei gsund (be well / stay healthy) is a warm farewell wish.",
+      "explanation": "Ya! Sei gsund (be well / stay healthy) is a warm farewell wish.",
       "vocab": ["fc-sei-gsund", "fc-gsund"],
       "needsReview": true
     },
@@ -34,13 +34,13 @@
       "vocab": ["fc-friede"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Sege", "meaning": "blessing", "phonetic": "ZAY-geh", "vocab": ["fc-sege"], "needsReview": true },
+    { "type": "introduce", "word": "Sege", "meaning": "blessing", "phonetic": "SAY-gheh", "vocab": ["fc-sege"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "A \"Sege\" is a blessing — a wish for good upon someone.",
-      "answer": true,
-      "explanation": "Ya — a Sege (blessing) and Friede (peace) are kind wishes shared in a Gmee.",
+      "statement": "A \"Sege\" is a song.",
+      "answer": false,
+      "explanation": "Nee! A Sege is a blessing. A song is a Lied.",
       "vocab": ["fc-sege", "fc-friede", "fc-gmee"],
       "needsReview": true
     },

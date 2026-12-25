@@ -2,7 +2,7 @@
   "unit": "greetings",
   "lesson_id": "greetings-0",
   "title": "The Building Blocks",
-  "subtitle": "I, it, is, a, the — the small words behind every sentence",
+  "subtitle": "I, it, is, a, the, the small words behind every sentence",
   "reviewStatus": "pending",
   "exercises": [
     { "type": "introduce", "word": "Ich", "meaning": "I", "phonetic": "ikh", "vocab": ["ich"], "needsReview": true },
@@ -14,7 +14,7 @@
       "vocab": ["ich"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "es", "meaning": "it", "phonetic": "es", "vocab": ["es"], "needsReview": true },
+    { "type": "introduce", "word": "es", "meaning": "it", "phonetic": "ess", "vocab": ["es"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"it\"?",
@@ -29,7 +29,7 @@
       "prompt": "True or False?",
       "statement": "\"is\" is a small word used to link two ideas, like \"the house is big.\"",
       "answer": true,
-      "explanation": "Ya — is (is) shows up in almost every sentence you'll build.",
+      "explanation": "Ya! Is (is) shows up in almost every sentence you'll build.",
       "vocab": ["is"],
       "needsReview": true
     },
@@ -55,9 +55,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"der\" and \"die\" are both ways to say \"the\" — der before masculine words, die before feminine ones.",
+      "statement": "\"der\" and \"die\" are both ways to say \"the\", der before masculine words, die before feminine ones.",
       "answer": true,
-      "explanation": "Ya — same word, \"the,\" just matched to whether the noun is masculine or feminine.",
+      "explanation": "Ya! Same word, \"the,\" just matched to whether the noun is masculine or feminine.",
       "vocab": ["fa-der", "die"],
       "needsReview": true
     },

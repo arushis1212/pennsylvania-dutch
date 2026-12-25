@@ -10,12 +10,17 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import {
   ProgressState,
   loadProgress,
+  readSavedProgress,
+  STORAGE_KEY,
   saveProgress,
   applyMistake,
   applyVocabResult,
   completeLesson,
   completeDailyReview,
   setDailyGoal,
+  setPace,
+  parseProgress,
+  type Pace,
   resetProgress,
   defaultProgress,
 } from "./progress";
@@ -35,36 +40,57 @@ export function useProgress() {
     setHydrated(true);
   }, []);
 
-  // Commit helper: apply a pure transition, persist, and re-render.
   const commit = useCallback((next: ProgressState) => {
     stateRef.current = next;
     saveProgress(next);
     setState(next);
   }, []);
 
-  // Keep Hoof regen fresh: re-resolve energy once a minute.
+  // Build every change on what is saved right now, not on this tab's memory, so
+  // a tab left open can't overwrite progress made in another one.
+  const update = useCallback(
+    (change: (current: ProgressState) => ProgressState) =>
+      commit(change(readSavedProgress() ?? stateRef.current)),
+    [commit],
+  );
+
+  // Show progress made in other tabs as it happens.
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === STORAGE_KEY || e.key === null) setState(loadProgress());
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
+  }, []);
+
+  // Keep Hoof regen fresh on screen. Regen is derived from timestamps, so this
+  // never needs to write to storage.
   useEffect(() => {
     if (!hydrated) return;
-    const tick = () => {
-      const cur = stateRef.current;
-      const energy = resolveEnergy(cur.energy);
-      if (energy.hooves !== cur.energy.hooves || energy.updatedAt !== cur.energy.updatedAt) {
-        commit({ ...cur, energy });
-      }
-    };
-    const id = window.setInterval(tick, 60_000);
+    const id = window.setInterval(() => {
+      const { energy } = stateRef.current;
+      const resolved = resolveEnergy(energy);
+      if (resolved.hooves !== energy.hooves) setState({ ...stateRef.current, energy: resolved });
+    }, 60_000);
     return () => window.clearInterval(id);
-  }, [hydrated, commit]);
+  }, [hydrated]);
 
   const actions = {
-    mistake: () => commit(applyMistake(stateRef.current)),
+    mistake: () => update((s) => applyMistake(s)),
     recordVocab: (vocabId: string, correct: boolean) =>
-      commit(applyVocabResult(stateRef.current, vocabId, correct)),
+      update((s) => applyVocabResult(s, vocabId, correct)),
     finishLesson: (lessonId: string, result: LessonResult) =>
-      commit(completeLesson(stateRef.current, lessonId, result)),
+      update((s) => completeLesson(s, lessonId, result)),
     finishReview: (segments: number) =>
-      commit(completeDailyReview(stateRef.current, segments)),
-    setGoal: (target: number) => commit(setDailyGoal(stateRef.current, target)),
+      update((s) => completeDailyReview(s, segments)),
+    setGoal: (target: number) => update((s) => setDailyGoal(s, target)),
+    setPace: (pace: Pace) => update((s) => setPace(s, pace)),
+    /** Replace progress from an exported file. Returns false if it isn't one. */
+    importProgress: (raw: string): boolean => {
+      const next = parseProgress(raw);
+      if (next) commit(next);
+      return next !== null;
+    },
     reset: () => commit(resetProgress()),
   };
 

@@ -15,11 +15,11 @@
       "vocab": ["nt-uhr", "nt-drei"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Zeit", "meaning": "time", "phonetic": "tsyte", "vocab": ["nt-zeit"], "needsReview": true },
+    { "type": "introduce", "word": "Zeit", "meaning": "time", "phonetic": "tsite", "vocab": ["nt-zeit"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"time\"",
-      "options": ["Zeit", "Uhr", "Daag", "Zeh"],
+      "options": ["Zeit", "Uhr", "Daag", "Zehe"],
       "answer": "Zeit",
       "vocab": ["nt-zeit"],
       "needsReview": true
@@ -27,17 +27,17 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Wie viel Uhr is es?\" asks what time it is.",
+      "statement": "\"Wieviel Uhr is es?\" asks what time it is.",
       "answer": true,
-      "explanation": "Ya! Literally \"how much o'clock is it?\" — reusing \"wie viel\" (how many) with \"Uhr\" (o'clock).",
+      "explanation": "Ya! Literally \"how much o'clock is it?\", reusing \"wieviel\" (how many) with \"Uhr\" (o'clock).",
       "vocab": ["nt-wieviel", "nt-uhr"],
       "needsReview": true
     },
     {
       "type": "word_bank",
       "prompt": "Build the question: \"What time is it?\"",
-      "answer": ["Wie", "viel", "Uhr", "is", "es"],
-      "bank": ["Wie", "viel", "Uhr", "is", "es", "Zeit"],
+      "answer": ["Wieviel", "Uhr", "is", "es"],
+      "bank": ["Wieviel", "Uhr", "is", "es", "Zeit"],
       "vocab": ["nt-wieviel", "nt-uhr"],
       "needsReview": true
     },
@@ -45,13 +45,13 @@
       "type": "word_bank",
       "prompt": "Build the answer: \"It is two o'clock.\"",
       "answer": ["Es", "is", "zwee", "Uhr"],
-      "bank": ["Es", "is", "zwee", "Uhr", "Zeit", "zeh"],
+      "bank": ["Es", "is", "zwee", "Uhr", "Zeit", "zehe"],
       "vocab": ["nt-zwee", "nt-uhr"],
       "needsReview": true
     },
     {
       "type": "translate",
-      "prompt": "Translate to English: \"Es is zeh Uhr.\"",
+      "prompt": "Translate to English: \"Es is zehe Uhr.\"",
       "answer": "it is ten o'clock",
       "acceptedAnswers": ["it's ten o'clock", "it is 10 o'clock"],
       "vocab": ["nt-zeh", "nt-uhr"],
@@ -63,7 +63,7 @@
       "pairs": [
         { "deitsh": "Uhr", "english": "o'clock" },
         { "deitsh": "Zeit", "english": "time" },
-        { "deitsh": "wie viel", "english": "how many" },
+        { "deitsh": "wieviel", "english": "how many" },
         { "deitsh": "zwelf", "english": "twelve" }
       ],
       "vocab": ["nt-uhr", "nt-zeit", "nt-wieviel", "nt-zwelf"],

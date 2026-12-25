@@ -46,7 +46,7 @@
     {
       "type": "multiple_choice",
       "prompt": "In the Kich, Mudder is cooking. Which word means \"kitchen\"?",
-      "options": ["Kich", "Schtupp", "Kammer", "Disch"],
+      "options": ["Kich", "Schtubb", "Kammer", "Disch"],
       "answer": "Kich",
       "vocab": ["fh-kich"],
       "needsReview": true
@@ -54,9 +54,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Grossmammi\" means \"grandmother.\"",
-      "answer": true,
-      "explanation": "Ya! Grossmammi is grandmother, Grossdaadi is grandfather.",
+      "statement": "\"Grossmammi\" means \"aunt.\"",
+      "answer": false,
+      "explanation": "Nee! Grossmammi is grandmother. An aunt is an Aendi.",
       "vocab": ["fh-grossmammi"],
       "needsReview": true
     },

@@ -15,7 +15,7 @@
       "vocab": ["fc-gott"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Glaawe", "meaning": "faith", "phonetic": "GLAH-veh", "vocab": ["fc-glaawe"], "needsReview": true },
+    { "type": "introduce", "word": "Glaawe", "meaning": "faith", "phonetic": "GLAW-veh", "vocab": ["fc-glaawe"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Which word means \"faith\"?",
@@ -33,17 +33,17 @@
       "vocab": ["fc-hoffning"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Liewe", "meaning": "love", "phonetic": "LEE-veh", "vocab": ["fc-liewe"], "needsReview": true },
+    { "type": "introduce", "word": "Lieb", "meaning": "love", "phonetic": "leep", "vocab": ["fc-liewe"], "needsReview": true },
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "\"Glaawe, Hoffning, un Liewe\" means \"faith, hope, and love.\"",
+      "statement": "\"Glaawe, Hoffning, un Lieb\" means \"faith, hope, and love.\"",
       "answer": true,
-      "explanation": "Ya — Glaawe (faith), Hoffning (hope), un (and) Liewe (love).",
+      "explanation": "Ya! Glaawe (faith), Hoffning (hope), un (and) Lieb (love).",
       "vocab": ["fc-glaawe", "fc-hoffning", "fc-liewe"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "wann Gott will", "meaning": "God willing", "phonetic": "vann gott vill", "vocab": ["fc-wann-gott-will"], "needsReview": true },
+    { "type": "introduce", "word": "wann Gott will", "meaning": "God willing", "phonetic": "vahn gott VILL", "vocab": ["fc-wann-gott-will"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "\"wann Gott will\" is a common saying meaning:",
@@ -59,7 +59,7 @@
         { "deitsh": "Gott", "english": "God" },
         { "deitsh": "Glaawe", "english": "faith" },
         { "deitsh": "Hoffning", "english": "hope" },
-        { "deitsh": "Liewe", "english": "love" }
+        { "deitsh": "Lieb", "english": "love" }
       ],
       "vocab": ["fc-gott", "fc-glaawe", "fc-hoffning", "fc-liewe"],
       "needsReview": true

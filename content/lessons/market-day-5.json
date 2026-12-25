@@ -10,24 +10,24 @@
     {
       "type": "multiple_choice",
       "prompt": "Grumbiere and Bohne are kinds of:",
-      "options": ["Gemies", "Frucht", "Geld", "Sack"],
+      "options": ["Gemies", "Obscht", "Geld", "Sack"],
       "answer": "Gemies",
       "vocab": ["md-gemies", "fd-grumbiere", "fd-bohne"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Frucht", "meaning": "fruit", "phonetic": "frookht", "vocab": ["md-frucht"], "needsReview": true },
+    { "type": "introduce", "word": "Obscht", "meaning": "fruit", "phonetic": "ohpsht", "vocab": ["md-frucht"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"fruit\"",
-      "options": ["Frucht", "Gemies", "Fleesch", "Kees"],
-      "answer": "Frucht",
+      "options": ["Obscht", "Gemies", "Fleesch", "Kaes"],
+      "answer": "Obscht",
       "vocab": ["md-frucht"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "Eppel", "meaning": "apples", "phonetic": "EP-pel", "vocab": ["md-eppel"], "needsReview": true },
+    { "type": "introduce", "word": "Eppel", "meaning": "apples", "phonetic": "EP-el", "vocab": ["md-eppel"], "needsReview": true },
     {
       "type": "multiple_choice",
-      "prompt": "Which is a kind of Frucht?",
+      "prompt": "Which is a kind of Obscht?",
       "options": ["Eppel", "Gemies", "Sack", "Geld"],
       "answer": "Eppel",
       "vocab": ["md-eppel", "md-frucht"],
@@ -37,9 +37,9 @@
     {
       "type": "true_false",
       "prompt": "True or False?",
-      "statement": "Eppel and Beere are both kinds of Frucht.",
-      "answer": true,
-      "explanation": "Ya — apples (Eppel) and berries (Beere) are fruit (Frucht); potatoes (Grumbiere) are Gemies.",
+      "statement": "Eppel and Beere are both kinds of Gemies.",
+      "answer": false,
+      "explanation": "Nee! Apples and berries are Obscht (fruit). Gemies is vegetables.",
       "vocab": ["md-eppel", "md-beere", "md-frucht"],
       "needsReview": true
     },
@@ -56,7 +56,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "Gemies", "english": "vegetables" },
-        { "deitsh": "Frucht", "english": "fruit" },
+        { "deitsh": "Obscht", "english": "fruit" },
         { "deitsh": "Eppel", "english": "apples" },
         { "deitsh": "Beere", "english": "berries" }
       ],

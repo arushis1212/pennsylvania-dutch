@@ -10,7 +10,7 @@
     {
       "type": "multiple_choice",
       "prompt": "On a Sunndaag the Nochbere gather. You greet a Freind:",
-      "options": ["Guder Mariye", "Gut Nacht", "Ade", "Wie viel"],
+      "options": ["Guder Mariye", "Gut Nacht", "Mach's gut", "Wieviel"],
       "answer": "Guder Mariye",
       "vocab": ["guder-mariye", "fc-nochber", "fc-freind"],
       "needsReview": true
@@ -18,8 +18,8 @@
     {
       "type": "word_bank",
       "prompt": "Build the sentence: \"We go together.\"",
-      "answer": ["Mir", "gehe", "zamme"],
-      "bank": ["Mir", "gehe", "zamme", "kumme", "besuche"],
+      "answer": ["Mir", "gehne", "zamme"],
+      "bank": ["Mir", "gehne", "zamme", "kumme", "bsuche"],
       "vocab": ["fc-mir", "fc-geh", "md-zamme"],
       "needsReview": true
     },
@@ -36,7 +36,7 @@
       "prompt": "Match each word to its meaning",
       "pairs": [
         { "deitsh": "Nochber", "english": "neighbor" },
-        { "deitsh": "Gmee", "english": "community" },
+        { "deitsh": "Gmee", "english": "church community" },
         { "deitsh": "Versammling", "english": "gathering" },
         { "deitsh": "Gascht", "english": "guest" }
       ],
@@ -48,21 +48,21 @@
       "prompt": "True or False?",
       "statement": "\"Nochbere helfe mitnanner\" means \"neighbors help one another.\"",
       "answer": true,
-      "explanation": "Ya — in a Gmee, the Leit helfe mitnanner (help one another).",
+      "explanation": "Ya! In a Gmee, the Leit helfe mitnanner (help one another).",
       "vocab": ["fc-nochber", "fh-helfe", "fc-mitnanner"],
       "needsReview": true
     },
     {
       "type": "multiple_choice",
       "prompt": "After sharing a meal you feel dankbaar and say:",
-      "options": ["Danki", "Nee", "Wie viel", "Ade"],
+      "options": ["Danki", "Nee", "Wieviel", "Mach's gut"],
       "answer": "Danki",
       "vocab": ["fc-dankbaar", "danki"],
       "needsReview": true
     },
     {
       "type": "word_bank",
-      "prompt": "Build the phrase: \"our community\"",
+      "prompt": "Build the phrase: \"our church community\"",
       "answer": ["unser", "Gmee"],
       "bank": ["unser", "Gmee", "mei", "Freind"],
       "vocab": ["fc-unser", "fc-gmee"],
@@ -91,7 +91,7 @@
         { "deitsh": "Sege", "english": "blessing" },
         { "deitsh": "Friede", "english": "peace" },
         { "deitsh": "Glaawe", "english": "faith" },
-        { "deitsh": "Liewe", "english": "love" }
+        { "deitsh": "Lieb", "english": "love" }
       ],
       "vocab": ["fc-sege", "fc-friede", "fc-glaawe", "fc-liewe"],
       "needsReview": true

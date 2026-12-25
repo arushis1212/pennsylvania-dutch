@@ -15,7 +15,7 @@
       "vocab": ["fh-koche"],
       "needsReview": true
     },
-    { "type": "introduce", "word": "butze", "meaning": "to clean", "phonetic": "BUT-seh", "vocab": ["fh-butze"], "needsReview": true },
+    { "type": "introduce", "word": "butze", "meaning": "to clean", "phonetic": "BUUT-seh", "vocab": ["fh-butze"], "needsReview": true },
     {
       "type": "multiple_choice",
       "prompt": "Select the word for \"to clean\"",
